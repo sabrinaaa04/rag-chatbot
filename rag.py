@@ -1,20 +1,18 @@
 import json
 import os
-import numpy as np
-import faiss
-import ollama
-from build_index import EMBED_MODEL, INDEX_PATH, CHUNKS_PATH
 import re
+
+import faiss
+import numpy as np
+import ollama
 from rank_bm25 import BM25Okapi
+
+from build_index import CHUNKS_PATH, EMBED_MODEL, INDEX_PATH, embed
 
 # Modell beim Start wählbar, z. B.: LLM_MODEL=qwen3.5:4b python app.py
 LLM_MODEL = os.environ.get("LLM_MODEL", "llama3.2:3b")
 TOP_K = 6  # Anzahl der Abschnitte, die dem Modell gegeben werden
 SEARCH_MODE = os.environ.get("SEARCH_MODE", "hybrid")  # "hybrid" oder "vector"
-
-index = faiss.read_index(INDEX_PATH)
-with open(CHUNKS_PATH, encoding="utf-8") as f:
-    chunks = json.load(f)
 
 
 def tokenize(text):
@@ -22,11 +20,30 @@ def tokenize(text):
     return re.findall(r"\w+", text.lower())
 
 
-bm25 = BM25Okapi([tokenize(c["text"]) for c in chunks])
+def make_store(chunks, index=None):
+    """Bündelt alles, was die Suche braucht: Abschnitte, FAISS-Index und BM25-Index.
+
+    Ohne fertigen Index werden die Embeddings hier neu berechnet
+    (z. B. für ein in der Weboberfläche hochgeladenes PDF).
+    """
+    if index is None:
+        vectors = embed([c["text"] for c in chunks])
+        index = faiss.IndexFlatIP(vectors.shape[1])
+        index.add(vectors)
+    return {"chunks": chunks, "index": index, "bm25": BM25Okapi([tokenize(c["text"]) for c in chunks])}
 
 
-def search(question, k=TOP_K, candidates=20):
+# Standard: Prüfungsordnung + Modulhandbuch aus build_index.py
+with open(CHUNKS_PATH, encoding="utf-8") as f:
+    DEFAULT_STORE = make_store(json.load(f), faiss.read_index(INDEX_PATH))
+
+
+def search(question, k=TOP_K, candidates=20, store=None):
     """Hybrid-Suche: Vektorsuche + BM25, abwechselnd zusammengeführt (Interleaving)."""
+    store = store or DEFAULT_STORE
+    chunks, index, bm25 = store["chunks"], store["index"], store["bm25"]
+    candidates = min(candidates, len(chunks))
+
     # 1) Bedeutungssuche mit Embeddings
     q = np.array(ollama.embed(model=EMBED_MODEL, input=[question])["embeddings"], dtype="float32")
     faiss.normalize_L2(q)
@@ -52,6 +69,7 @@ def search(question, k=TOP_K, candidates=20):
             break
     return [{**chunks[i], "method": m} for i, m in found.items()]
 
+
 def ask_llm(prompt):
     """Schickt einen Prompt an das lokale Sprachmodell."""
     extra = {}
@@ -65,12 +83,13 @@ def ask_llm(prompt):
     )
     return response["message"]["content"]
 
+
 def answer_without_rag(question):
     return ask_llm(question)
 
 
-def answer_with_rag(question):
-    hits = search(question)
+def answer_with_rag(question, store=None):
+    hits = search(question, store=store)
     context = "\n\n".join(
         f"[{n}] ({h['source']}, S. {h['page']}): {h['text']}" for n, h in enumerate(hits, 1)
     )
