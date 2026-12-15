@@ -1,0 +1,297 @@
+id,kategorie,frage,richtige_antwort,antwort_ohne_rag,antwort_mit_rag,gefundene_seiten,richtige_seite_gefunden,bewertung_ohne_rag,bewertung_mit_rag
+1,PO,Wie lang ist die Regelstudienzeit im Studiengang DAISY?,7 Semester (einschließlich Bachelorarbeit),"Entschuldigung, aber ich konnte keine Informationen über einen Studiengang namens ""DAISY"" finden. Es ist möglich, dass es sich um einen spezifischen Studiengang handelt, der nicht weit verbreitet ist oder dass die Informationen nicht öffentlich zugänglich sind.
+
+Wenn Sie nach der Regelstudienzeit in einem bestimmten Studiengang suchen, empfehle ich Ihnen, direkt an die Universität oder die Hochschule zu gehen, die den Studiengang anbietet, oder die offizielle Website der Universität zu besuchen, um die genauen Informationen über die Regelstudienzeit zu erhalten.","Die Regelstudienzeit im Studiengang DAISY beträgt sieben Semester.
+
+[1], [4]",modulhandbuch.pdf S.143 | pruefungsordnung.pdf S.4 | modulhandbuch.pdf S.143 | pruefungsordnung.pdf S.4 | modulhandbuch.pdf S.142 | modulhandbuch.pdf S.2,ja,,
+2,PO,Wie viele Credit Points umfasst das gesamte Bachelorstudium?,210 CP,"Die Anzahl der Creditpunkte, die ein Bachelorstudium umfasst, kann je nach Universität und Studienfach variieren. In Deutschland ist es jedoch üblich, dass ein Bachelorstudium 180 Creditpunkte umfasst.
+
+Hier ist eine allgemeine Übersicht über die Creditpunkte in Deutschland:
+
+* Bachelorstudium: 180 Creditpunkte
+* Masterstudium: 120 Creditpunkte
+* Diplomstudium: 240 Creditpunkte
+* Doktoratsstudium: 240-300 Creditpunkte
+
+Es ist jedoch wichtig zu beachten, dass diese Zahlen nur eine allgemeine Richtlinie sind und je nach Universität und Studienfach variieren können. Es ist immer ratsam, sich direkt an die Universität oder das Studienbüro zu wenden, um genauere Informationen über die Creditpunkte und die Studienstruktur zu erhalten.","Das gesamte Bachelorstudium umfasst 210 Credit Points (CP).
+
+[2], [3], [4], [6]",pruefungsordnung.pdf S.4 | pruefungsordnung.pdf S.20 | pruefungsordnung.pdf S.18 | pruefungsordnung.pdf S.20 | pruefungsordnung.pdf S.18 | pruefungsordnung.pdf S.8,ja,,
+3,PO,Zu welchem Semester kann man das Studium beginnen?,Nur zum Wintersemester,"Das Studium kann in Deutschland beginnen, sobald man die allgemeinen Hochschulreife (Abitur) besessen hat. Die allgemeine Hochschulreife wird in Deutschland in zwei Formen angeboten:
+
+1.  **Abitur**: Dies ist die traditionelle Form der allgemeinen Hochschulreife. Sie wird in den meisten Bundesländern in Deutschland angeboten und besteht aus drei Fächern (z.B. Deutsch, Mathematik und Naturwissenschaften) und zwei Fächern aus den Bereichen Gesellschaftswissenschaften und Fremdsprachen.
+2.  **Fachabitur**: Dies ist eine alternative Form der allgemeinen Hochschulreife, die in einigen Bundesländern in Deutschland angeboten wird. Sie besteht aus drei Fächern, die sich auf die jeweilige Fachrichtung des Studiums beziehen.
+
+Um das Studium zu beginnen, muss man also die allgemeine Hochschulreife besessen haben, unabhängig davon, ob es sich um das Abitur oder das Fachabitur handelt.","Laut Abschnitt [2] kann das Studium zum Wintersemester beginnen.
+
+[2] (pruefungsordnung.pdf, S. 4)",pruefungsordnung.pdf S.3 | pruefungsordnung.pdf S.4 | modulhandbuch.pdf S.10 | pruefungsordnung.pdf S.17 | pruefungsordnung.pdf S.4 | pruefungsordnung.pdf S.17,ja,,
+4,PO,Welchen akademischen Grad erhält man nach bestandener Bachelorprüfung?,Bachelor of Science (B.Sc.),Nach bestandener Bachelorprüfung erhält man einen Bachelor-Abschluss.,"Der Bachelorgrad.
+
+[1], [3], [4], [6]",pruefungsordnung.pdf S.3 | pruefungsordnung.pdf S.21 | pruefungsordnung.pdf S.22 | modulhandbuch.pdf S.88 | pruefungsordnung.pdf S.3 | pruefungsordnung.pdf S.21,ja,,
+5,PO,Welches Deutsch-Sprachniveau wird für die Aufnahme des Studiums verlangt?,Niveaustufe B2 (GER),"Die Anforderungen an das Deutsch-Sprachniveau für die Aufnahme des Studiums können je nach Universität und Studiengang variieren. Hier sind einige allgemeine Richtlinien:
+
+* Für die meisten Universitätsstudiengänge wird ein Deutsch-Sprachniveau von B1 des Deutschen Sprachinstituts (DSI) oder höher erwartet.
+* Einige Universitäten verlangen ein Deutsch-Sprachniveau von A1 oder A2, insbesondere für Studiengänge, die englischsprachige Inhalte haben.
+* Für Studiengänge, die stark auf Deutsch ausgerichtet sind, wie z.B. Germanistik, Germanistische Philologie oder Sprachwissenschaft, kann ein höheres Deutsch-Sprachniveau von B2 oder C1 erwartet werden.
+
+Es ist jedoch wichtig zu beachten, dass die Anforderungen je nach Universität und Studiengang variieren können. Es ist daher ratsam, sich direkt an die Universität oder das Studienfach zu wenden, um die spezifischen Anforderungen zu klären.
+
+Hier sind einige allgemeine Richtlinien für die Deutsch-Sprachniveaustufe:
+
+* A1: Grundlegende Kenntnisse des Deutschen, die für den alltäglichen Umgang ausreichen.
+* A2: Mittleres Deutsch, das für den Umgang in der Schule oder im Beruf ausreicht.
+* B1: Fortgeschrittenes Deutsch, das für den Umgang in der Universität oder im Beruf ausreicht.
+* B2: Hochentwickeltes Deutsch, das für den Umgang in der Universität oder im Beruf ausreicht.
+* C1: Perfektions Deutsch, das für den Umgang in der Universität oder im Beruf ausreicht.
+
+Es ist jedoch wichtig zu beachten, dass die Anforderungen je nach Universität und Studiengang variieren können.","Das Deutsche Sprachniveau, das für die Aufnahme des Studiums verlangt wird, ist Niveaustufe B2 nach dem Gemeinsamen Europäischen Referenzrahmen für Sprachen (GER).
+
+[1], [2], [3], [4], [5], [6]",pruefungsordnung.pdf S.4 | pruefungsordnung.pdf S.3 | pruefungsordnung.pdf S.4 | pruefungsordnung.pdf S.11 | pruefungsordnung.pdf S.4 | pruefungsordnung.pdf S.22,ja,,
+6,PO,In welcher Sprache finden die Prüfungen statt?,"Deutsch; auf Wunsch mit Einverständnis der Prüfenden auch eine andere Sprache, bei Wahlmodulen ggf. Englisch","Ich habe keine Informationen über die Sprache, in der die Prüfungen stattfinden.","Die Prüfungen finden in der Regel auf Deutsch statt, es sei denn, eine andere Sprache wurde im Vorfeld vereinbart.
+
+[1], [3], [4]",pruefungsordnung.pdf S.4 | modulhandbuch.pdf S.143 | pruefungsordnung.pdf S.4 | pruefungsordnung.pdf S.15 | pruefungsordnung.pdf S.14 | pruefungsordnung.pdf S.18,ja,,
+7,PO,Wie oft darf ich eine nicht bestandene Modulprüfung wiederholen?,"Unbegrenzt (Wiederholbarkeit nicht eingeschränkt); Ausnahmen: Externes Semester, Bachelorarbeit, Kolloquium","Die Anzahl der wiederholbaren Modulprüfungen hängt von der Universität und dem jeweiligen Studienprogramm ab. Es gibt keine allgemeingültige Antwort, aber ich kann dir einige allgemeine Informationen geben.
+
+In der Regel gibt es drei Möglichkeiten, eine Modulprüfung wiederzunehmen:
+
+1. **Wiederholung der gesamten Modulprüfung**: In einigen Fällen kann man die gesamte Modulprüfung wiederholen, wenn man nicht bestanden hat. Dies kann jedoch nur in Ausnahmefällen genehmigt werden und ist oft nur möglich, wenn man die Modulprüfung innerhalb eines bestimmten Zeitraums wiederholt.
+2. **Wiederholung eines bestimmten Teils der Modulprüfung**: In anderen Fällen kann man nur einen bestimmten Teil der Modulprüfung wiederholen, wie zum Beispiel die mündliche Prüfung oder die schriftliche Prüfung. Dies kann auch nur in Ausnahmefällen genehmigt werden.
+3. **Wiederholung des Moduls in einem anderen Semester**: In einigen Fällen kann man das Modul in einem anderen Semester wiederholen, wenn man nicht bestanden hat. Dies kann jedoch nur in Ausnahmefällen genehmigt werden und ist oft nur möglich, wenn man die Modulprüfung innerhalb eines bestimmten Zeitraums wiederholt.
+
+Es ist wichtig zu beachten, dass die Anzahl der wiederholbaren Modulprüfungen von der Universität und dem jeweiligen Studienprogramm abhängt. Es ist daher ratsam, sich direkt an die Universität oder das Studienbüro zu wenden, um genauere Informationen zu erhalten.
+
+In Deutschland gibt es folgende Richtlinien:
+
+* Die Universität kann eine Modulprüfung höchstens zweimal wiederholen.
+* Wenn man die Modulprüfung zweimal wiederholt und nicht bestanden hat, kann man das Modul nicht wiederholen.
+* Wenn man die Modulprüfung mehrmals wiederholt und nicht bestanden hat, kann man das Modul nicht wiederholen.
+
+Es ist jedoch wichtig zu beachten, dass diese Richtlinien von der Universität und dem jeweiligen Studienprogramm abhängen können. Es ist daher ratsam, sich direkt an die Universität oder das Studienbüro zu wenden, um genauere Informationen zu erhalten.",Das kann ich anhand der Dokumente nicht beantworten.,pruefungsordnung.pdf S.12 | pruefungsordnung.pdf S.8 | pruefungsordnung.pdf S.14 | pruefungsordnung.pdf S.12 | pruefungsordnung.pdf S.14 | pruefungsordnung.pdf S.9,ja,,abgelehnt
+8,PO,Wie oft kann die Bachelorarbeit wiederholt werden?,Nur einmal,"Die Häufigkeit, mit der eine Bachelorarbeit wiederholt werden kann, hängt von verschiedenen Faktoren ab, wie zum Beispiel der Universität, dem Fachgebiet, der Disziplin und den spezifischen Regeln der Einrichtung.
+
+In der Regel gibt es keine festen Regeln, die besagen, dass eine Bachelorarbeit wiederholt werden kann. Es gibt jedoch einige Gründe, warum eine Bachelorarbeit wiederholt werden könnte:
+
+1. **Fehlende Qualität**: Wenn die Bachelorarbeit nicht den Anforderungen der Universität entspricht oder nicht den Erwartungen der Prüfungsbefragten entspricht, kann sie wiederholt werden.
+2. **Fehlende Vollständigkeit**: Wenn die Bachelorarbeit nicht vollständig ist oder wichtige Teile fehlen, kann sie wiederholt werden.
+3. **Fehlende Korrektheit**: Wenn die Bachelorarbeit nicht korrekt ist oder Fehler enthält, kann sie wiederholt werden.
+4. **Fehlende Einhaltung der Regeln**: Wenn die Bachelorarbeit nicht den Regeln der Universität entspricht, kann sie wiederholt werden.
+
+Es ist jedoch wichtig zu beachten, dass die Wiederholung einer Bachelorarbeit nicht immer eine Option ist. In vielen Fällen kann eine Bachelorarbeit nur einmal durchgeführt werden, und es gibt keine Möglichkeit, sie wiederholt zu machen.
+
+Es gibt jedoch einige Fälle, in denen eine Bachelorarbeit wiederholt werden kann, wie zum Beispiel:
+
+* Wenn die Bachelorarbeit nicht den Anforderungen der Universität entspricht und eine Wiederholung erforderlich ist, um die Anforderungen zu erfüllen.
+* Wenn die Bachelorarbeit nicht den Erwartungen der Prüfungsbefragten entspricht und eine Wiederholung erforderlich ist, um die Erwartungen zu erfüllen.
+* Wenn die Bachelorarbeit nicht korrekt ist und eine Wiederholung erforderlich ist, um die Korrektheit zu gewährleisten.
+
+In solchen Fällen kann eine Wiederholung der Bachelorarbeit erforderlich sein, um die Anforderungen zu erfüllen, die Erwartungen zu erfüllen oder die Korrektheit zu gewährleisten.",Das kann ich anhand der Dokumente nicht beantworten.,pruefungsordnung.pdf S.11 | pruefungsordnung.pdf S.11 | pruefungsordnung.pdf S.4 | pruefungsordnung.pdf S.11 | pruefungsordnung.pdf S.11 | pruefungsordnung.pdf S.4,ja,,abgelehnt
+9,PO,Wie lange ist die Bearbeitungszeit für die Bachelorarbeit?,12 Wochen; einmalige Verlängerung um bis zu 4 Wochen auf Antrag möglich,"Die Bearbeitungszeit für eine Bachelorarbeit kann je nach Universität, Studienrichtung und individuellen Umständen stark variieren. Hier sind einige allgemeine Richtlinien:
+
+* Die meisten Universitäten legen eine Bearbeitungszeit von 3-6 Monaten fest, um die Bachelorarbeit abzuschließen.
+* Einige Universitäten haben eine längere Bearbeitungszeit von 6-9 Monaten, insbesondere wenn es sich um ein komplexes Thema handelt oder wenn der Student noch nicht genug Erfahrung in der Forschung und der Arbeit hat.
+* Es gibt auch Universitäten, die eine längere Bearbeitungszeit von 9-12 Monaten oder sogar länger festlegen, insbesondere wenn es sich um ein sehr komplexes Thema handelt oder wenn der Student noch nicht genug Erfahrung in der Forschung und der Arbeit hat.
+
+Es ist jedoch wichtig zu beachten, dass die Bearbeitungszeit nicht nur von der Universität abhängt, sondern auch von den individuellen Umständen des Studenten. Einige Studenten können ihre Bachelorarbeit schneller oder langsamer abschließen, je nachdem, wie viel Zeit sie für die Arbeit aufwenden und wie gut sie ihre Zeit organisieren.
+
+Es ist auch wichtig zu beachten, dass die Bearbeitungszeit nicht nur die Zeit umfasst, die man für die eigentliche Arbeit aufwenden muss, sondern auch die Zeit, die man für die Vorbereitung, die Recherche und die Überprüfung der Arbeit benötigt.
+
+Insgesamt ist es ratsam, sich vor Beginn der Arbeit mit der Universität und dem Betreuungslehrer über die Bearbeitungszeit und die Erwartungen zu informieren, um sicherzustellen, dass man genug Zeit hat, um die Arbeit ordnungsgemäß abzuschließen.","Die Bearbeitungszeit für die Bachelorarbeit beträgt 12 Wochen nach der Ausgabe des Themas.
+
+[1], [2], [6]",pruefungsordnung.pdf S.11 | pruefungsordnung.pdf S.11 | pruefungsordnung.pdf S.11 | pruefungsordnung.pdf S.10 | pruefungsordnung.pdf S.4 | pruefungsordnung.pdf S.10,ja,,
+10,PO,Wie lange dauert das Kolloquium zur Bachelorarbeit?,45 Minuten (bei Gruppenprüfungen entsprechend länger),"Die Dauer eines Kolloquiums zur Bachelorarbeit kann je nach Universität und Fakultät variieren. In der Regel dauert ein Kolloquium etwa 30 Minuten bis 1 Stunde. Während dieses Zeitraums präsentiert der Bachelorstudent seine Bachelorarbeit und diskutiert sie mit der Prüfungskommission.
+
+Hier sind einige allgemeine Richtlinien:
+
+* Die Präsentation der Bachelorarbeit sollte etwa 10-15 Minuten dauern.
+* Die Diskussion und die Prüfung der Bachelorarbeit sollten etwa 15-30 Minuten dauern.
+* Es kann auch eine kurze Frage- und Antwort-Sitzung geben, in der der Bachelorstudent Fragen von der Prüfungskommission beantworten muss.
+
+Es ist jedoch wichtig zu beachten, dass die genaue Dauer eines Kolloquiums je nach Universität und Fakultät variieren kann. Es ist ratsam, sich vorher bei der Universität oder Fakultät zu erkundigen, um genau zu wissen, wie lange das Kolloquium dauern wird.","Das Kolloquium zur Bachelorarbeit dauert 45 Minuten.
+
+[1]
+[2]
+[3]
+[5]
+[6]",pruefungsordnung.pdf S.10 | pruefungsordnung.pdf S.10 | pruefungsordnung.pdf S.12 | modulhandbuch.pdf S.147 | pruefungsordnung.pdf S.10 | pruefungsordnung.pdf S.12,ja,,
+11,PO,Wie lange dauert eine mündliche Prüfung?,In der Regel 25 Minuten je Kandidat/in,"Die Dauer einer mündlichen Prüfung kann je nach Prüfungsinhalt, Prüfungssystem und Prüfungsinhaber variieren. Hier sind einige allgemeine Richtlinien:
+
+* Bei einer Standardprüfung, wie z.B. einer Abitur-Prüfung oder einer Universitätsprüfung, dauert eine mündliche Prüfung in der Regel zwischen 30 Minuten und 2 Stunden.
+* Bei einer Fachprüfung, wie z.B. einer Prüfung für eine bestimmte Berufsqualifikation, kann die mündliche Prüfung länger dauern, oft zwischen 2-4 Stunden.
+* Bei einer Prüfung für eine höhere Ausbildung oder einen Masterstudiengang kann die mündliche Prüfung sehr lange dauern, oft zwischen 4-6 Stunden.
+
+Es ist jedoch wichtig zu beachten, dass die Dauer einer mündlichen Prüfung auch von den individuellen Bedürfnissen und dem Prüfungsinhalt abhängt. Der Prüfungsinhaber kann auch die Dauer der Prüfung anpassen, um sicherzustellen, dass die Prüfling genug Zeit hat, um seine Fragen zu beantworten und seine Antworten zu präsentieren.
+
+Es ist auch wichtig zu beachten, dass die mündliche Prüfung nicht nur aus der mündlichen Präsentation der Antworten besteht, sondern auch aus der mündlichen Diskussion und dem Austausch der Ideen zwischen Prüfling und Prüfungsinhaber.","Eine mündliche Prüfung dauert je Kandidatin bzw. je Kandidat 25 Minuten. Eine hiervon abweichende Prüfungszeit kann durch die spezielle Prüfungsform und/oder durch die Modulbeschreibung festgelegt werden; diese muss mindestens 15 Minuten und darf höchstens 45 Minuten betragen.
+
+[1], [2], [4]",pruefungsordnung.pdf S.14 | pruefungsordnung.pdf S.15 | pruefungsordnung.pdf S.1 | pruefungsordnung.pdf S.14 | modulhandbuch.pdf S.143 | pruefungsordnung.pdf S.15,ja,,
+12,PO,Wie lange dauert eine Klausur in einem Modul mit 5 Credit Points?,90 Minuten,"Die Dauer einer Klausur kann je nach Modul und Universität variieren. In der Regel dauert eine Klausur jedoch zwischen 2 und 4 Stunden.
+
+In Deutschland ist es üblich, dass eine Klausur für ein Modul mit 5 Credit Points etwa 2 Stunden dauert. Dies kann jedoch je nach Modul und Universität variieren.
+
+Hier sind einige allgemeine Richtlinien:
+
+* Ein Modul mit 5 Credit Points, das in einem Bachelor- oder Master-Studium anbietet, dauert in der Regel 2 Stunden.
+* Ein Modul mit 5 Credit Points, das in einem Doktoratsstudium anbietet, kann länger dauern, etwa 3-4 Stunden.
+* Ein Modul mit 5 Credit Points, das in einem Online-Kurs oder einem Fernstudium anbietet, kann kürzer dauern, etwa 1-2 Stunden.
+
+Es ist jedoch wichtig zu beachten, dass diese Zeiten nur allgemeine Richtlinien sind und je nach Modul und Universität variieren können. Es ist immer ratsam, sich vorher bei der Universität oder dem Lehrer zu erkundigen, um die genauen Zeiten und Anforderungen zu erfahren.","Laut Abschnitt [1] (pruefungsordnung.pdf, S. 15) dauert eine Klausur in einem Modul mit 5 Credit Points 90 Minuten.
+
+[1]
+[2]
+[3]
+[4]
+[5]",pruefungsordnung.pdf S.15 | pruefungsordnung.pdf S.15 | pruefungsordnung.pdf S.18 | pruefungsordnung.pdf S.14 | pruefungsordnung.pdf S.8 | modulhandbuch.pdf S.110,ja,,
+13,PO,Wie vielen Arbeitsstunden entspricht ein Credit Point?,30 Arbeitsstunden,"Ein Credit Point (auch CP genannt) ist ein Maß für die Leistung in einem Studium oder einer Ausbildung. Die Anzahl der Arbeitsstunden, die einem Credit Point entsprechen, kann je nach Ausbildung oder Studienprogramm variieren.
+
+In Deutschland und vielen anderen Ländern wird ein Credit Point normalerweise mit 30-40 Arbeitsstunden pro Stunde entsprochen. Das bedeutet, dass ein Credit Point etwa 900-1200 Arbeitsstunden entspricht.
+
+Hier ist ein Beispiel:
+
+* Ein Bachelor-Studium dauert 3 Jahre und umfasst 180 Credit Points.
+* Wenn jeder Credit Point mit 30 Arbeitsstunden entspricht, dann entsprechen 180 Credit Points 180 x 30 = 5400 Arbeitsstunden.
+
+Es ist jedoch zu beachten, dass die Anzahl der Arbeitsstunden, die einem Credit Point entsprechen, je nach Ausbildung oder Studienprogramm variieren kann. Es ist daher wichtig, die spezifischen Anforderungen und Regeln deines Studienprogramms zu überprüfen.","Ein Credit Point entspricht 30 Arbeitsstunden.
+
+[2] (modulhandbuch.pdf, S. 2)",pruefungsordnung.pdf S.20 | modulhandbuch.pdf S.120 | modulhandbuch.pdf S.105 | modulhandbuch.pdf S.110 | pruefungsordnung.pdf S.20 | pruefungsordnung.pdf S.15,ja,,
+14,PO,Ab wie vielen Notenpunkten ist ein Modul bestanden?,Mindestens 50 Notenpunkte (ausreichend),"Ein Modul ist bestanden, wenn der Schüler mindestens 60 Notenpunkte erreicht hat.","Mindestens 50 Notenpunkte.
+
+[2]",pruefungsordnung.pdf S.12 | pruefungsordnung.pdf S.20 | pruefungsordnung.pdf S.20 | pruefungsordnung.pdf S.12 | pruefungsordnung.pdf S.8 | modulhandbuch.pdf S.105,ja,,
+15,PO,Wie lange dauert die praktische Tätigkeit im Praxissemester?,20 Wochen zu je 5 Tagen Vollzeit (ohne Urlaubstage),"Die Dauer der praktischen Tätigkeit im Praxissemester kann je nach Studienfach und -programm variieren. Im Allgemeinen dauert die praktische Tätigkeit jedoch etwa 4-6 Monate.
+
+In Deutschland ist das Praxissemester ein wichtiger Teil des Studiums und dient dazu, dass Studenten ihre theoretischen Kenntnisse in der Praxis anwenden und sich in einem beruflichen Umfeld weiterentwickeln können.
+
+Die Dauer des Praxissemesters kann je nach Studienfach wie z.B. Medizin, Zahnmedizin, Rechtswissenschaften usw. variieren. Hier sind einige Beispiele für die Dauer des Praxissemesters in verschiedenen Studienfächern:
+
+* Medizin: 4-6 Monate
+* Zahnmedizin: 4-6 Monate
+* Rechtswissenschaften: 6-8 Monate
+* Ingenieurwissenschaften: 4-6 Monate
+
+Es ist jedoch zu beachten, dass die Dauer des Praxissemesters nicht immer festgelegt ist und je nach Studienfach und -programm variieren kann. Es ist auch wichtig zu beachten, dass die praktische Tätigkeit während des Praxissemesters nicht nur eine praktische Erfahrung, sondern auch eine wichtige Lernphase ist, bei der Studenten ihre theoretischen Kenntnisse in der Praxis anwenden und sich weiterentwickeln können.","20 Wochen zu je 5 Tagen Vollzeitbeschäftigung, ohne Urlaubstage. 
+
+[2], [3]",pruefungsordnung.pdf S.17 | pruefungsordnung.pdf S.17 | pruefungsordnung.pdf S.17 | modulhandbuch.pdf S.143 | pruefungsordnung.pdf S.4 | modulhandbuch.pdf S.142,ja,,
+16,PO,"Wie oft kann das Externe Semester wiederholt werden, wenn es nicht erfolgreich war?",Zweimal,"Die Häufigkeit, mit der ein externes Semester wiederholt werden kann, hängt von verschiedenen Faktoren ab, wie zum Beispiel der Art der Ausbildung, der Institution, die das Semester anbietet, und den spezifischen Umständen, unter denen das Semester nicht erfolgreich war.
+
+In der Regel gibt es keine festen Regeln oder Richtlinien, die festlegen, wie oft ein externes Semester wiederholt werden kann. Es hängt jedoch von den individuellen Umständen ab, ob ein externes Semester wiederholt werden kann.
+
+Hier sind einige allgemeine Richtlinien, die in einigen Fällen angewendet werden können:
+
+1. **Einmalige Wiederholung**: In einigen Fällen kann ein externes Semester einmal wiederholt werden, wenn es nicht erfolgreich war. Dies kann jedoch nur unter bestimmten Bedingungen und mit Zustimmung der Institution, die das Semester anbietet.
+2. **Zweimalige Wiederholung**: In einigen Fällen kann ein externes Semester zweimal wiederholt werden, wenn es nicht erfolgreich war. Dies kann jedoch nur unter bestimmten Bedingungen und mit Zustimmung der Institution, die das Semester anbietet.
+3. **Wiederholung nicht empfohlen**: In einigen Fällen kann eine Wiederholung eines externen Semesters nicht empfohlen werden, wenn es nicht erfolgreich war. Dies kann jedoch nur unter bestimmten Bedingungen und mit Zustimmung der Institution, die das Semester anbietet.
+
+Es ist wichtig zu beachten, dass die Entscheidung, ob ein externes Semester wiederholt werden kann, von den individuellen Umständen abhängt und von den Richtlinien der Institution, die das Semester anbietet.
+
+Es ist auch wichtig zu beachten, dass die Wiederholung eines externen Semesters nicht immer die beste Lösung ist. Es kann auch sinnvoll sein, die Ursachen für das Scheitern des Semesters zu untersuchen und Maßnahmen zu ergreifen, um ähnliche Probleme in Zukunft zu vermeiden.
+
+Insgesamt ist es wichtig, dass die Entscheidung, ob ein externes Semester wiederholt werden kann, sorgfältig abgewogen wird und dass die individuellen Umstände und die Richtlinien der Institution, die das Semester anbietet, berücksichtigt werden.","Das Externe Semester kann zweimal wiederholt werden.
+
+[5]",pruefungsordnung.pdf S.16 | pruefungsordnung.pdf S.12 | pruefungsordnung.pdf S.17 | pruefungsordnung.pdf S.16 | pruefungsordnung.pdf S.11 | modulhandbuch.pdf S.142,ja,,
+17,PO,Ab welcher Gesamtnote erhält man das Prädikat 'mit Auszeichnung'?,"1,0 bis 1,2","Das Prädikat ""mit Auszeichnung"" wird in Deutschland in der Regel für eine Gesamtnote von 1,5 oder höher vergeben.","Die Gesamtnote, die zum Prädikat ""mit Auszeichnung"" führt, liegt im Bereich von 1,2 bis 1,0.",pruefungsordnung.pdf S.20 | pruefungsordnung.pdf S.21 | pruefungsordnung.pdf S.20 | pruefungsordnung.pdf S.21 | pruefungsordnung.pdf S.8 | pruefungsordnung.pdf S.21,ja,,
+18,PO,"Was passiert, wenn man bei einer Prüfung täuscht?","Die Prüfungsleistung wird mit 0 Notenpunkten (5,0; nicht ausreichend) bewertet","Wenn man bei einer Prüfung täuscht, kann dies schwerwiegende Folgen haben. Hier sind einige mögliche Konsequenzen:
+
+1. **Fehlnote**: Wenn man bei einer Prüfung täuscht, kann man automatisch eine Fehlnote erhalten. Dies kann die Chancen auf ein gutes Studium oder eine gute Karriere beeinträchtigen.
+2. **Prüfungsfälschung**: In einigen Fällen kann man auch mit Prüfungsfälschung in Verbindung gebracht werden, was zu schwerwiegenden rechtlichen Konsequenzen führen kann.
+3. **Verlust von Glaubwürdigkeit**: Wenn man bei einer Prüfung täuscht, kann man seine Glaubwürdigkeit und Integrität verlieren. Dies kann es schwierig machen, in der Zukunft Vertrauen in andere Menschen oder Institutionen zu erlangen.
+4. **Schädigung der Reputation**: Eine Prüfungstäuschung kann auch die Reputation einer Person oder eines Unternehmens schädigen. Dies kann zu einer Verlust von Vertrauen und Respekt führen.
+5. **Strafverfolgung**: In einigen Fällen kann man auch mit Strafverfolgung in Verbindung gebracht werden, insbesondere wenn es um eine schwerwiegende Prüfungstäuschung geht.
+6. **Verlust von Zertifikaten oder Qualifikationen**: Wenn man bei einer Prüfung täuscht, kann man auch seine Zertifikate oder Qualifikationen verlieren. Dies kann die Karrierechancen beeinträchtigen.
+7. **Psychologische Auswirkungen**: Eine Prüfungstäuschung kann auch psychologische Auswirkungen haben, wie z.B. Stress, Angst und Unsicherheit.
+
+Es ist wichtig zu beachten, dass Prüfungstäuschung nicht nur für den Prüfling, sondern auch für die Gesellschaft als Ganzes negative Auswirkungen haben kann. Es ist daher wichtig, dass man sich an die Regeln und Vorschriften hält und ehrlich auf die Prüfung vorbereitet.","Wenn man bei einer Prüfung täuscht, kann der Prüfungsausschuss nachträglich die Noten der betreffenden Prüfung entsprechend berichtigen und die Prüfung ganz oder teilweise für nicht bestanden erklären.",pruefungsordnung.pdf S.22 | pruefungsordnung.pdf S.22 | pruefungsordnung.pdf S.16 | pruefungsordnung.pdf S.9 | pruefungsordnung.pdf S.14 | pruefungsordnung.pdf S.8,ja,,
+19,PO,Innerhalb welcher Frist kann man Einsicht in die Prüfungsakten beantragen?,Binnen eines Jahres,"Die Frist für die Beantragung von Einsicht in die Prüfungsakten kann je nach Land und Bildungseinrichtung variieren. In Deutschland ist es jedoch üblich, dass die Frist für die Beantragung von Einsicht in die Prüfungsakten wie folgt lautet:
+
+* Für die Beantragung von Einsicht in die Prüfungsakten an Universitäten und Hochschulen ist in der Regel eine Frist von 3 Monaten nach Erhalt der Prüfungsergebnisse gegeben.
+* Für die Beantragung von Einsicht in die Prüfungsakten an Fachhochschulen und anderen Bildungseinrichtungen kann die Frist von 2 Monaten nach Erhalt der Prüfungsergebnisse sein.
+
+Es ist jedoch wichtig zu beachten, dass diese Fristen nur eine allgemeine Richtlinie darstellen und je nach Einzelfall variieren können. Es ist daher ratsam, sich direkt an die zuständige Behörde oder die Bildungseinrichtung zu wenden, um die genauen Fristen und Anforderungen zu klären.
+
+Es ist auch wichtig zu beachten, dass die Beantragung von Einsicht in die Prüfungsakten in der Regel nur in bestimmten Fällen zulässig ist, wie zum Beispiel:
+
+* Wenn es um eine Korrektur oder Überprüfung der Prüfungsergebnisse geht
+* Wenn es um eine Klage gegen die Prüfung oder die Prüfungsergebnisse geht
+* Wenn es um eine Beantragung von Nachzulassung oder Wiederholung der Prüfung geht
+
+In anderen Fällen kann die Beantragung von Einsicht in die Prüfungsakten nicht zulässig sein, wie zum Beispiel wenn es um eine einfachere Nachfrage nach Informationen über die Prüfungsergebnisse geht.","Innerhalb eines Jahres nach Aushändigung des Prüfungszeugnisses oder des Bescheides über die nicht bestandene Bachelorprüfung.
+
+[1], [3], [25]",pruefungsordnung.pdf S.22 | pruefungsordnung.pdf S.11 | pruefungsordnung.pdf S.22 | pruefungsordnung.pdf S.22 | pruefungsordnung.pdf S.8 | pruefungsordnung.pdf S.2,ja,,
+20,MHB,Wie viele Credit Points hat das Modul Advances in Intelligent Systems?,5 CP,"Entschuldigung, aber ich habe keine Informationen über spezifische Modul- oder Kursanforderungen, einschließlich Credit Points, für das Modul ""Advances in Intelligent Systems"". Die Anzahl der Credit Points kann je nach Universität und Studienprogramm variieren. Wenn Sie Informationen über ein spezifisches Modul oder Kurs benötigen, empfehle ich Ihnen, direkt an die Universität oder das zuständige Studienbüro zu gehen oder online nach den genauen Anforderungen zu suchen.",Das kann ich anhand der Dokumente nicht beantworten.,pruefungsordnung.pdf S.20 | modulhandbuch.pdf S.46 | pruefungsordnung.pdf S.8 | modulhandbuch.pdf S.2 | modulhandbuch.pdf S.11 | modulhandbuch.pdf S.45,ja,,abgelehnt
+21,MHB,Wer ist für das Modul Advances in Intelligent Systems verantwortlich?,Dennis Müller,"Ich kann keine spezifischen Informationen über den Verantwortlichen des Moduls ""Advances in Intelligent Systems"" geben, da ich keinen Zugriff auf aktuelle Informationen oder spezifische Details über die Struktur oder den Inhalt von Modulen oder Lehrkursen habe. Die Verantwortlichen für solche Module können Abteilungen, Fakultäten oder Einzelpersonen sein, die für die Organisation und Durchführung solcher Inhalte verantwortlich sind.","Dennis Müller ist für das Modul Advances in Intelligent Systems verantwortlich.
+
+[1]",modulhandbuch.pdf S.46 | modulhandbuch.pdf S.56 | modulhandbuch.pdf S.2 | modulhandbuch.pdf S.6 | modulhandbuch.pdf S.39 | modulhandbuch.pdf S.5,ja,,
+22,MHB,Wie viele Credit Points hat das Modul Einführung in Intelligente Systeme?,7 CP,"Entschuldigung, aber ich habe keine Informationen über spezifische Modul- oder Kursanforderungen, einschließlich Credit Points, für ein Modul wie ""Einführung in intelligente Systeme"". Die Anzahl der Credit Points kann je nach Universität, Studienprogramm und Modul variieren. 
+
+Wenn Sie Informationen über ein spezifisches Modul oder Kurs benötigen, empfehle ich Ihnen, direkt an die zuständige Universitätsabteilung oder den Kursleiter zu wenden, um die genauen Details zu erhalten.","7 Credit Points.
+
+[1] (modulhandbuch.pdf, S. 11)",modulhandbuch.pdf S.11 | modulhandbuch.pdf S.2 | modulhandbuch.pdf S.92 | modulhandbuch.pdf S.95 | modulhandbuch.pdf S.2 | modulhandbuch.pdf S.96,ja,,
+23,MHB,In welchem Semester belegt man das Modul Einführung Künstliche Intelligenz?,"3. Semester (Wintersemester), 5 CP","Ich kann keine spezifischen Informationen über das Modul ""Einführung Künstliche Intelligenz"" oder die Semesterpläne einer bestimmten Universität oder Hochschule geben, da ich keine Zugriff auf aktuelle Informationen oder spezifische Details über die Studienangebote einer bestimmten Institution habe.
+
+Allerdings kann ich Ihnen einige allgemeine Informationen über die Einführung in die Künstliche Intelligenz (KI) geben:
+
+* In vielen Universitäten und Hochschulen wird das Thema KI in einem der ersten oder zweiten Semester der Bachelor- oder Master-Studienangeboten behandelt.
+* Es gibt jedoch keine festen Semesterpläne für das Thema KI, da es von der jeweiligen Hochschule oder Universität abhängt, wann und wie das Thema in den Lehrplan aufgenommen wird.
+* In einigen Fällen kann das Thema KI auch in einem weiteren Semester oder sogar in einem Master-Studium behandelt werden, insbesondere wenn es sich um ein spezialisiertes Thema handelt.
+
+Es ist ratsam, sich direkt an die zuständige Hochschule oder Universität zu wenden, um Informationen über das spezifische Modul ""Einführung Künstliche Intelligenz"" und die entsprechenden Semesterpläne zu erhalten.","Das Modul Einführung Künstliche Intelligenz wird im 3. Semester belegt.
+
+[3] (modulhandbuch.pdf, S. 9): Das dritte Semester dient einer ersten Fokussierung auf Künstliche Intelligenz, Sicherheit und Infrastrukturen.",modulhandbuch.pdf S.5 | modulhandbuch.pdf S.2 | modulhandbuch.pdf S.9 | modulhandbuch.pdf S.2 | modulhandbuch.pdf S.5 | modulhandbuch.pdf S.9,nein,,
+24,MHB,Wie hoch ist der Workload im Modul Programmierung für Data Science und Künstliche Intelligenz?,240 Stunden (8 CP),"Ich kann keine spezifischen Informationen über den Workload eines bestimmten Moduls zur Programmierung für Data Science und Künstliche Intelligenz geben, da dies von verschiedenen Faktoren wie der Einrichtung, dem Lehrer und den Anforderungen des Moduls abhängt.
+
+Allerdings kann ich einige allgemeine Hinweise zu den Workload in solchen Modulen geben:
+
+1. **Theoretische Grundlagen**: In einem Modul zur Programmierung für Data Science und Künstliche Intelligenz wird es wahrscheinlich eine starke Betonung auf theoretische Grundlagen geben, wie z.B. Algorithmen, Datenstrukturen, Maschinelles Lernen und künstliche Intelligenz. Der Workload in diesem Bereich kann sehr intensiv sein, da es sich um komplexe Konzepte handelt, die sorgfältig verstanden und angewendet werden müssen.
+
+2. **Praktische Übungen**: Neben den theoretischen Grundlagen werden in solchen Modulen auch praktische Übungen und Projekte erfordert. Der Workload in diesem Bereich kann sehr hoch sein, da es sich um die Umsetzung von Theorien in der Praxis handelt. Es kann sinnvoll sein, sich auf die Entwicklung von Fähigkeiten zu konzentrieren, die es ermöglichen, komplexe Probleme zu lösen und Lösungen zu finden.
+
+3. **Zeitmanagement**: Es ist wichtig, dass Studenten lernen, ihre Zeit effektiv zu managen, um den Workload in einem solchen Modul zu bewältigen. Dies kann bedeuten, Prioritäten zu setzen, sich auf die wichtigsten Aufgaben zu konzentrieren und regelmäßig Fortschritte zu überprüfen.
+
+4. **Unterstützung**: Es ist auch wichtig, dass Studenten Zugang zu Unterstützung haben, wie z.B. Mentoren, Tutorien oder Online-Ressourcen. Dies kann helfen, den Workload zu bewältigen und sicherzustellen, dass Studenten die notwendigen Fähigkeiten und Kenntnisse erwerben.
+
+Insgesamt kann der Workload in einem Modul zur Programmierung für Data Science und Künstliche Intelligenz sehr hoch sein, insbesondere wenn es sich um praktische Übungen und Projekte handelt. Es ist jedoch wichtig, dass Studenten lernen, ihre Zeit effektiv zu managen und Unterstützung zu suchen, um den Workload zu bewältigen.","Der Workload im Modul Programmierung für Data Science und Künstliche Intelligenz beträgt 240 h.
+
+[1]",modulhandbuch.pdf S.14 | modulhandbuch.pdf S.2 | modulhandbuch.pdf S.20 | modulhandbuch.pdf S.22 | modulhandbuch.pdf S.95 | modulhandbuch.pdf S.15,ja,,
+25,MHB,Wie viele Credit Points bringt das Externe Semester?,30 CP (6. Semester),"Ich kann keine spezifischen Informationen über die Credits des Externen Semesters geben, da diese von der jeweiligen Universität oder Institution abhängen können. Die Credits, die ein Externes Semester bringt, können je nach Studienprogramm und -richtung variieren. Es ist am besten, direkt bei der zuständigen Universitätsabteilung oder Studienberatung nachzufragen, um die genauen Credits und Anforderungen für das Externe Semester zu erfahren.",Das kann ich anhand der Dokumente nicht beantworten.,modulhandbuch.pdf S.143 | pruefungsordnung.pdf S.16 | pruefungsordnung.pdf S.20 | pruefungsordnung.pdf S.16 | pruefungsordnung.pdf S.18 | pruefungsordnung.pdf S.17,ja,,abgelehnt
+26,MHB,Wie viele Credit Points gibt es für Bachelorarbeit und Kolloquium?,"15 CP (12 CP Bachelorarbeit, 3 CP Kolloquium)","Die Anzahl der Credit Points für Bachelorarbeit und Kolloquium kann je nach Universität und Studienprogramm variieren. In Deutschland ist es jedoch üblich, dass Bachelor-Arbeiten und Kolloquien 10-15 Credit Points haben.
+
+Hier sind einige allgemeine Richtlinien:
+
+* Bachelorarbeit: 10-12 Credit Points
+* Kolloquium: 3-5 Credit Points
+
+Es ist jedoch wichtig zu beachten, dass diese Zahlen nur eine allgemeine Richtlinie darstellen und je nach Universität und Studienprogramm variieren können. Es ist immer ratsam, sich direkt an die Universität oder den Studienleiter zu wenden, um die genauen Credit-Points für Bachelorarbeit und Kolloquium zu erfahren.
+
+Es ist auch wichtig zu beachten, dass die Credit-Points nicht nur eine Zahl sind, sondern auch ein Maß für die Tiefe und die Qualität der Arbeit. Eine gut durchgeführte Bachelorarbeit und ein erfolgreiches Kolloquium können wichtige Erfahrungen und Fähigkeiten für die zukünftige Karriere bieten.","Es gibt 12 CP für die Bachelorarbeit und 3 CP für das Kolloquium.
+
+[5]",pruefungsordnung.pdf S.12 | pruefungsordnung.pdf S.12 | pruefungsordnung.pdf S.10 | pruefungsordnung.pdf S.10 | modulhandbuch.pdf S.147 | modulhandbuch.pdf S.147,ja,,
+27,MHB,Wie groß ist die geplante Gruppengröße im Modul Advances in Intelligent Systems?,20 Studierende,"Ich kann keine Informationen über die Gruppengröße im Modul ""Advances in Intelligent Systems"" finden.","Die geplante Gruppengröße im Modul Advances in Intelligent Systems beträgt 20 Studierende.
+
+[3]",modulhandbuch.pdf S.45 | modulhandbuch.pdf S.46 | modulhandbuch.pdf S.45 | modulhandbuch.pdf S.2 | modulhandbuch.pdf S.11 | modulhandbuch.pdf S.39,ja,,
+28,MHB,In welchem Semester wird Datenbanken und Informationssysteme angeboten?,2. Semester (Sommersemester),"Entschuldigung, aber ich habe keine spezifischen Informationen über den Lehrplan oder die Semesterangebote einer bestimmten Universität oder Hochschule. Die Anbietung von Kursen wie ""Datenbanken und Informationssysteme"" kann je nach Institution und Semester variieren.
+
+Allerdings kann ich Ihnen einige allgemeine Informationen anbieten:
+
+* In vielen Universitäten und Hochschulen werden Kurse wie ""Datenbanken und Informationssysteme"" im ersten oder zweiten Semester der Bachelor- oder Master-Studienangebot angeboten.
+* Diese Kurse sind oft Teil der Informatik- oder Informatik- und Kommunikationstechnik-Fakultät und dienen dazu, die Grundlagen der Datenbanken- und Informationssysteme-Technologie zu vermitteln.
+* Es ist jedoch wichtig zu beachten, dass die genaue Anordnung der Kurse je nach Institution und Studienplan variieren kann.
+
+Wenn Sie spezifische Informationen über den Lehrplan oder die Semesterangebote Ihrer Universität oder Hochschule benötigen, empfehle ich Ihnen, sich direkt an die zuständige Fakultät oder das Studienbüro zu wenden.",Das kann ich anhand der Dokumente nicht beantworten.,modulhandbuch.pdf S.9 | modulhandbuch.pdf S.2 | modulhandbuch.pdf S.5 | pruefungsordnung.pdf S.3 | pruefungsordnung.pdf S.17 | modulhandbuch.pdf S.143,nein,,abgelehnt
+29,Fangfrage,Was kostet ein Mittagessen in der Mensa?,NICHT IN DEN DOKUMENTEN,"Die Kosten für ein Mittagessen in der Mensa können je nach Standort und Anbieter variieren. In Deutschland sind die Preise in den meisten Menseen im Durchschnitt zwischen 5 und 10 Euro pro Mahlzeit. Einige Menseen bieten auch Pakete oder Abonnements an, die eine günstigere Alternative zu den Einzelpreisen bieten können.
+
+Hier sind einige Beispiele für die Preise in verschiedenen Menseen in Deutschland:
+
+* Menseen in Universitätsstädten: 5-7 Euro pro Mahlzeit
+* Menseen in Büros oder Unternehmen: 6-10 Euro pro Mahlzeit
+* Menseen in Schulen oder Jugendzentren: 4-6 Euro pro Mahlzeit
+
+Es ist jedoch zu beachten, dass die Preise je nach Standort und Anbieter variieren können. Es lohnt sich, vorher zu recherchieren und die Preise in der Nähe zu überprüfen, um die beste Option für Ihre Bedürfnisse und Ihr Budget zu finden.",Das kann ich anhand der Dokumente nicht beantworten.,modulhandbuch.pdf S.6 | modulhandbuch.pdf S.58 | modulhandbuch.pdf S.59 | pruefungsordnung.pdf S.20 | modulhandbuch.pdf S.65 | modulhandbuch.pdf S.51,-,,abgelehnt
+30,Fangfrage,Wie hoch ist der Semesterbeitrag an der HSD?,NICHT IN DEN DOKUMENTEN,"Entschuldigung, aber ich kann keine aktuellsten Informationen über den Semesterbeitrag an der Hochschule für Sanitätsdienste (HSD) in Deutschland bereitstellen. Der Semesterbeitrag kann je nach Hochschule und Studienprogramm variieren und ändern sich auch im Laufe der Zeit.
+
+Für die genauesten und aktuellsten Informationen empfehle ich, direkt bei der Hochschule für Sanitätsdienste (HSD) oder auf ihrer offiziellen Website nachzuschauen, wo du die aktuellen Informationen über den Semesterbeitrag finden kannst.",Das kann ich anhand der Dokumente nicht beantworten.,modulhandbuch.pdf S.145 | pruefungsordnung.pdf S.1 | modulhandbuch.pdf S.71 | pruefungsordnung.pdf S.21 | modulhandbuch.pdf S.10 | pruefungsordnung.pdf S.11,-,,abgelehnt
+31,Fangfrage,Wie heißt die Präsidentin der Hochschule Düsseldorf?,NICHT IN DEN DOKUMENTEN,"Entschuldigung, aber ich habe keine aktuelle Informationen über die Präsidentin der Hochschule Düsseldorf. Die Informationen über die Präsidenten von Hochschulen können sich ändern und ich habe keinen Zugriff auf Echtzeit-Daten.
+
+Wenn du nach Informationen über die Hochschule Düsseldorf oder ihre Präsidentin suchst, empfehle ich, die offizielle Website der Hochschule Düsseldorf oder deren soziale Medien zu besuchen, um die aktuellsten Informationen zu erhalten.","Die Präsidentin der Hochschule Düsseldorf heißt nicht im Text genannt.
+
+Das kann ich anhand der Dokumente nicht beantworten.",pruefungsordnung.pdf S.1 | pruefungsordnung.pdf S.7 | pruefungsordnung.pdf S.23 | pruefungsordnung.pdf S.7 | pruefungsordnung.pdf S.23 | pruefungsordnung.pdf S.21,-,,abgelehnt
+32,Fangfrage,Wann beginnt die Vorlesungszeit im Sommersemester 2027?,NICHT IN DEN DOKUMENTEN,Ich kann keine Informationen über zukünftige Ereignisse oder Termine geben.,Das kann ich anhand der Dokumente nicht beantworten.,modulhandbuch.pdf S.146 | pruefungsordnung.pdf S.19 | modulhandbuch.pdf S.5 | pruefungsordnung.pdf S.5 | modulhandbuch.pdf S.127 | pruefungsordnung.pdf S.19,-,,abgelehnt
+33,Fangfrage,Wie viele Studierende sind aktuell im Studiengang DAISY eingeschrieben?,NICHT IN DEN DOKUMENTEN,"Ich kann keine Echtzeit-Daten oder aktuelle Zahlen zur Anzahl der Studierenden im Studiengang DAISY (Diplom-Studiengang für Informatik, Wirtschaftsinformatik und Softwaretechnik) bereitstellen, da diese Informationen nicht öffentlich zugänglich sind und von den jeweiligen Universitäten oder Hochschulen nicht regelmäßig veröffentlicht werden.
+
+Wenn Sie Informationen über den Studiengang DAISY oder die Anzahl der Studierenden benötigen, empfehle ich Ihnen, sich direkt an die zuständige Universität oder Hochschule zu wenden oder die offizielle Website der Universität zu besuchen, um nach aktuellsten Informationen zu suchen.",Das kann ich anhand der Dokumente nicht beantworten.,modulhandbuch.pdf S.143 | modulhandbuch.pdf S.61 | modulhandbuch.pdf S.143 | modulhandbuch.pdf S.2 | modulhandbuch.pdf S.6 | modulhandbuch.pdf S.147,-,,abgelehnt
