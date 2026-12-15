@@ -1,0 +1,6 @@
+pypdf==7.1.1
+faiss-cpu==1.16.0
+numpy==2.4.6
+ollama==0.6.3
+rank-bm25==0.2.2
+gradio==6.33.1
