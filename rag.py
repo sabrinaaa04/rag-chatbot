@@ -10,6 +10,7 @@ from rank_bm25 import BM25Okapi
 # Modell beim Start wählbar, z. B.: LLM_MODEL=qwen3.5:4b python app.py
 LLM_MODEL = os.environ.get("LLM_MODEL", "llama3.2:3b")
 TOP_K = 6  # Anzahl der Abschnitte, die dem Modell gegeben werden
+SEARCH_MODE = os.environ.get("SEARCH_MODE", "hybrid")  # "hybrid" oder "vector"
 
 index = faiss.read_index(INDEX_PATH)
 with open(CHUNKS_PATH, encoding="utf-8") as f:
@@ -31,6 +32,8 @@ def search(question, k=TOP_K, candidates=20):
     faiss.normalize_L2(q)
     _, vec_ids = index.search(q, candidates)
     vector_ranking = [int(i) for i in vec_ids[0]]
+    if SEARCH_MODE == "vector":
+        return [{**chunks[i], "method": "Vektor"} for i in vector_ranking[:k]]
 
     # 2) Stichwortsuche mit BM25
     bm25_scores = bm25.get_scores(tokenize(question))
