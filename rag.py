@@ -23,7 +23,7 @@ bm25 = BM25Okapi([tokenize(c["text"]) for c in chunks])
 
 
 def search(question, k=TOP_K, candidates=20):
-    """Hybrid-Suche: Vektorsuche + BM25, kombiniert per Reciprocal Rank Fusion."""
+    """Hybrid-Suche: Vektorsuche + BM25, abwechselnd zusammengeführt (Interleaving)."""
     # 1) Bedeutungssuche mit Embeddings
     q = np.array(ollama.embed(model=EMBED_MODEL, input=[question])["embeddings"], dtype="float32")
     faiss.normalize_L2(q)
@@ -34,7 +34,7 @@ def search(question, k=TOP_K, candidates=20):
     bm25_scores = bm25.get_scores(tokenize(question))
     bm25_ranking = [int(i) for i in np.argsort(bm25_scores)[::-1][:candidates]]
 
-        # 3) Abwechselnd je einen Treffer aus beiden Listen nehmen (ohne Doppelte)
+    # 3) Abwechselnd je einen Treffer aus beiden Listen nehmen (ohne Doppelte)
     found = {}  # Abschnitt-Nummer -> womit gefunden
     for vec_i, bm_i in zip(vector_ranking, bm25_ranking):
         for i, method in ((vec_i, "Vektor"), (bm_i, "BM25")):

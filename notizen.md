@@ -22,6 +22,14 @@
   → Ergebnis: „Regelstudienzeit im Studiengang DAISY“ jetzt richtig beantwortet (7 Semester, PO S. 4 über BM25).
 - Quellenangabe des Modells teilweise falsch: Antwort richtig, aber es nennt auch eine Quelle,
   in der die Antwort nicht steht. → Limitation kleiner Modelle; in der Auswertung Antwort und Quelle getrennt bewerten.
+- Wiederholungsfrage: Hybrid-Suche findet PO S. 12 (§ 17 Abs. 3: Wiederholbarkeit nicht eingeschränkt),
+  Llama 3.2 lehnt mit strengem Prompt trotzdem ab → Generierungsfehler.
+- Test mit lockerem Prompt (Schlussfolgerungen erlaubt): Modell antwortet FALSCH „nur einmal“,
+  weil es die Kolloquiums-Regel (PO S. 11) auf alle Prüfungen überträgt. Keine Quellenangabe.
+  → Zielkonflikt: lockerer Prompt = mehr Antworten, aber Halluzinationen; strenger Prompt = Ablehnung.
+  → Entscheidung: strenger Prompt, weil bei Prüfungsordnungen keine Antwort besser ist als eine falsche.
+- Größeres Modell (qwen2.5:3b) konnte wegen instabilem Internet nicht geladen werden → später testen.
+- Lockerer Prompt: Regelstudienzeit richtig, Mensa richtig abgelehnt, aber Quellenangaben fehlen komplett.
 
 ## Offene Punkte
 - Hybrid-Suche testen ✅ erledigt
