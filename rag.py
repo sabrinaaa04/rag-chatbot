@@ -1,4 +1,5 @@
 import json
+import os
 import numpy as np
 import faiss
 import ollama
@@ -6,7 +7,8 @@ from build_index import EMBED_MODEL, INDEX_PATH, CHUNKS_PATH
 import re
 from rank_bm25 import BM25Okapi
 
-LLM_MODEL = "llama3.2:3b"
+# Modell beim Start wählbar, z. B.: LLM_MODEL=qwen3.5:4b python app.py
+LLM_MODEL = os.environ.get("LLM_MODEL", "llama3.2:3b")
 TOP_K = 6  # Anzahl der Abschnitte, die dem Modell gegeben werden
 
 index = faiss.read_index(INDEX_PATH)
@@ -49,13 +51,16 @@ def search(question, k=TOP_K, candidates=20):
 
 def ask_llm(prompt):
     """Schickt einen Prompt an das lokale Sprachmodell."""
+    extra = {}
+    if LLM_MODEL.startswith("qwen3"):
+        extra["think"] = False  # Qwen 3.x: Denkprozess abschalten, nur die Antwort ausgeben
     response = ollama.chat(
         model=LLM_MODEL,
         messages=[{"role": "user", "content": prompt}],
         options={"temperature": 0},  # möglichst gleiche Antworten bei gleicher Frage
+        **extra,
     )
     return response["message"]["content"]
-
 
 def answer_without_rag(question):
     return ask_llm(question)
