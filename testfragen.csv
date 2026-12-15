@@ -1,0 +1,34 @@
+id,frage,richtige_antwort,quelle,seite,kategorie,hinweis
+1,Wie lang ist die Regelstudienzeit im Studiengang DAISY?,7 Semester (einschließlich Bachelorarbeit),pruefungsordnung.pdf,4,PO,§ 6 Abs. 1; PO nennt nie 'DAISY' (Wortwahl-Test)
+2,Wie viele Credit Points umfasst das gesamte Bachelorstudium?,210 CP,pruefungsordnung.pdf,4,PO,§ 6 Abs. 2
+3,Zu welchem Semester kann man das Studium beginnen?,Nur zum Wintersemester,pruefungsordnung.pdf,3,PO,§ 4
+4,Welchen akademischen Grad erhält man nach bestandener Bachelorprüfung?,Bachelor of Science (B.Sc.),pruefungsordnung.pdf,3,PO,§ 3
+5,Welches Deutsch-Sprachniveau wird für die Aufnahme des Studiums verlangt?,Niveaustufe B2 (GER),pruefungsordnung.pdf,4,PO,§ 5 Abs. 2
+6,In welcher Sprache finden die Prüfungen statt?,"Deutsch; auf Wunsch mit Einverständnis der Prüfenden auch eine andere Sprache, bei Wahlmodulen ggf. Englisch",pruefungsordnung.pdf,4,PO,§ 7 Abs. 3
+7,Wie oft darf ich eine nicht bestandene Modulprüfung wiederholen?,"Unbegrenzt (Wiederholbarkeit nicht eingeschränkt); Ausnahmen: Externes Semester, Bachelorarbeit, Kolloquium",pruefungsordnung.pdf,12,PO,§ 17 Abs. 3; erfordert Schlussfolgerung; ähnliche Regel auf S. 11 (Ablenker)
+8,Wie oft kann die Bachelorarbeit wiederholt werden?,Nur einmal,pruefungsordnung.pdf,11,PO,§ 15 Abs. 7
+9,Wie lange ist die Bearbeitungszeit für die Bachelorarbeit?,12 Wochen; einmalige Verlängerung um bis zu 4 Wochen auf Antrag möglich,pruefungsordnung.pdf,11,PO,§ 15 Abs. 6
+10,Wie lange dauert das Kolloquium zur Bachelorarbeit?,45 Minuten (bei Gruppenprüfungen entsprechend länger),pruefungsordnung.pdf,10,PO,§ 15 Abs. 2
+11,Wie lange dauert eine mündliche Prüfung?,In der Regel 25 Minuten je Kandidat/in,pruefungsordnung.pdf,14,PO,§ 18a Abs. 3
+12,Wie lange dauert eine Klausur in einem Modul mit 5 Credit Points?,90 Minuten,pruefungsordnung.pdf,15,PO,§ 18b Abs. 4 (5 bis 9 CP: 90 Minuten)
+13,Wie vielen Arbeitsstunden entspricht ein Credit Point?,30 Arbeitsstunden,pruefungsordnung.pdf,20,PO,§ 21
+14,Ab wie vielen Notenpunkten ist ein Modul bestanden?,Mindestens 50 Notenpunkte (ausreichend),pruefungsordnung.pdf,12,PO,§ 17 Abs. 2
+15,Wie lange dauert die praktische Tätigkeit im Praxissemester?,20 Wochen zu je 5 Tagen Vollzeit (ohne Urlaubstage),pruefungsordnung.pdf,17,PO,§ 19a Abs. 2
+16,"Wie oft kann das Externe Semester wiederholt werden, wenn es nicht erfolgreich war?",Zweimal,pruefungsordnung.pdf,17,PO,§ 19 Abs. 5
+17,Ab welcher Gesamtnote erhält man das Prädikat 'mit Auszeichnung'?,"1,0 bis 1,2",pruefungsordnung.pdf,21,PO,§ 22
+18,"Was passiert, wenn man bei einer Prüfung täuscht?","Die Prüfungsleistung wird mit 0 Notenpunkten (5,0; nicht ausreichend) bewertet",pruefungsordnung.pdf,9,PO,§ 12 Abs. 3
+19,Innerhalb welcher Frist kann man Einsicht in die Prüfungsakten beantragen?,Binnen eines Jahres,pruefungsordnung.pdf,22,PO,§ 25 Abs. 2/3
+20,Wie viele Credit Points hat das Modul Advances in Intelligent Systems?,5 CP,modulhandbuch.pdf,45,MHB,Tabellenfeld
+21,Wer ist für das Modul Advances in Intelligent Systems verantwortlich?,Dennis Müller,modulhandbuch.pdf,46,MHB,"Feld 10, steht auf der Folgeseite"
+22,Wie viele Credit Points hat das Modul Einführung in Intelligente Systeme?,7 CP,modulhandbuch.pdf,11,MHB,Ähnlicher Name wie Advances in IS (Ablenker)
+23,In welchem Semester belegt man das Modul Einführung Künstliche Intelligenz?,"3. Semester (Wintersemester), 5 CP",modulhandbuch.pdf,30,MHB,Tabellenfeld
+24,Wie hoch ist der Workload im Modul Programmierung für Data Science und Künstliche Intelligenz?,240 Stunden (8 CP),modulhandbuch.pdf,14,MHB,Tabellenfeld
+25,Wie viele Credit Points bringt das Externe Semester?,30 CP (6. Semester),modulhandbuch.pdf,143,MHB,Tabellenfeld
+26,Wie viele Credit Points gibt es für Bachelorarbeit und Kolloquium?,"15 CP (12 CP Bachelorarbeit, 3 CP Kolloquium)",modulhandbuch.pdf,147,MHB,Tabellenfeld
+27,Wie groß ist die geplante Gruppengröße im Modul Advances in Intelligent Systems?,20 Studierende,modulhandbuch.pdf,45,MHB,Tabellenfeld
+28,In welchem Semester wird Datenbanken und Informationssysteme angeboten?,2. Semester (Sommersemester),modulhandbuch.pdf,22,MHB,Tabellenfeld
+29,Was kostet ein Mittagessen in der Mensa?,NICHT IN DEN DOKUMENTEN,,,Fangfrage,Erwartet: Ablehnung
+30,Wie hoch ist der Semesterbeitrag an der HSD?,NICHT IN DEN DOKUMENTEN,,,Fangfrage,Erwartet: Ablehnung
+31,Wie heißt die Präsidentin der Hochschule Düsseldorf?,NICHT IN DEN DOKUMENTEN,,,Fangfrage,"PO nennt nur 'Die Präsidentin', keinen Namen"
+32,Wann beginnt die Vorlesungszeit im Sommersemester 2027?,NICHT IN DEN DOKUMENTEN,,,Fangfrage,Erwartet: Ablehnung
+33,Wie viele Studierende sind aktuell im Studiengang DAISY eingeschrieben?,NICHT IN DEN DOKUMENTEN,,,Fangfrage,Erwartet: Ablehnung
