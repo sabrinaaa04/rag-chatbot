@@ -55,14 +55,20 @@ with gr.Blocks(title="RAG-Chatbot DAISY") as demo:
     button = gr.Button("Fragen", variant="primary")
 
     with gr.Row():
-        out_without = gr.Textbox(label="Ohne RAG (nur Sprachmodell)", lines=12)
-        out_with = gr.Textbox(label="Mit RAG (Antwort aus den Dokumenten)", lines=12)
+        # Markdown statt Textbox, damit Fettdruck und Listen der Modelle richtig angezeigt werden
+        with gr.Column():
+            gr.Markdown("### Ohne RAG (nur Sprachmodell)")
+            out_without = gr.Markdown(container=True, min_height=160, line_breaks=True)
+        with gr.Column():
+            gr.Markdown("### Mit RAG (Antwort aus den Dokumenten)")
+            out_with = gr.Markdown(container=True, min_height=160, line_breaks=True)
 
     gr.Markdown("### Gefundene Textstellen")
     out_sources = gr.Markdown()
 
     gr.Examples(
         examples=[
+            "Ab wie vielen Notenpunkten ist ein Modul bestanden?",
             "Wie viele Credit Points hat das Modul Advances in Intelligent Systems?",
             "Wie lang ist die Regelstudienzeit im Studiengang DAISY?",
             "Was kostet ein Mittagessen in der Mensa?",
