@@ -28,7 +28,7 @@ PDFs ─► Text pro Seite ─► Abschnitte (800 Zeichen, 150 Überlappung)
                                    ▼
 Frage ─► Hybrid-Suche (abwechselnd Treffer aus beiden Listen, Top 6)
                                    ▼
-          Sprachmodell (Llama 3.2, 3B) ─► Antwort + Quellenangabe
+          Sprachmodell (Qwen 3.5 4B oder Llama 3.2 3B) ─► Antwort + Quellenangabe
 ```
 
 - **Lokal mit Ollama:** kostenlos, offline lauffähig, Dokumente verlassen den Rechner nicht.
@@ -40,17 +40,22 @@ Frage ─► Hybrid-Suche (abwechselnd Treffer aus beiden Listen, Top 6)
 
 ## Ergebnisse
 
-Auswertung mit 33 Testfragen (28 beantwortbar, 5 Fangfragen), manuell bewertet (siehe `bewertung.csv`):
+Auswertung mit 33 Testfragen (28 beantwortbar, 5 Fangfragen), manuell bewertet
+(siehe `bewertung.csv` für Llama und `bewertung_qwen.csv` für Qwen):
 
-| 28 beantwortbare Fragen | richtig | falsch (halluziniert) | abgelehnt |
+| 28 beantwortbare Fragen | richtig | falsch | abgelehnt |
 |---|---|---|---|
-| ohne RAG | 0 | 17 | 11 |
-| mit RAG | **21** | **2** | 5 |
+| Llama 3.2 (3B) ohne RAG | 0 | 17 | 11 |
+| Llama 3.2 (3B) mit RAG | 21 | 2 | 5 |
+| Qwen 3.5 (4B) ohne RAG | 3 | 24 | 1 |
+| Qwen 3.5 (4B) mit RAG | **25** | **1** | **2** |
 
-- Fangfragen: mit RAG alle 5 korrekt abgelehnt, ohne RAG 3 halluziniert.
+- Fangfragen: mit RAG lehnen beide Modelle alle 5 korrekt ab. Ohne RAG lehnt Llama 2 ab, Qwen nur 1.
 - Die Suche findet in 26 von 28 Fällen die richtige Seite (Hit@6 = 93 %).
-- 6 von 7 Fehlern mit RAG sind **Generierungsfehler**: Die richtige Stelle wurde gefunden,
-  das kleine Sprachmodell hat sie aber nicht genutzt.
+- Bei Llama sind 6 von 7 Fehlern **Generierungsfehler**: Die richtige Stelle wurde gefunden,
+  aber nicht genutzt. Qwen löst alle 6 davon, macht aber 2 neue Fehler.
+- **Abschnittsgröße** (nur Suche, gleiche Textmenge): 400 Zeichen 28/28, 800 Zeichen 26/28, 1200 Zeichen 24/28
+  richtige Seiten. Bei 28 Fragen ist das nur ein Hinweis.
 
 ## Installation
 
@@ -59,6 +64,7 @@ Getestet auf macOS (Apple M1, 8 GB RAM) mit Python 3.11.
 1. **Ollama** installieren: https://ollama.com und die Modelle laden:
    ```bash
    ollama pull llama3.2:3b
+   ollama pull qwen3.5:4b
    ollama pull bge-m3
    ```
 2. **Repository klonen und Umgebung einrichten:**
@@ -79,8 +85,11 @@ Getestet auf macOS (Apple M1, 8 GB RAM) mit Python 3.11.
 | Befehl | Was passiert |
 |---|---|
 | `python app.py` | Startet die Weboberfläche unter http://127.0.0.1:7860 (Antworten ohne/mit RAG nebeneinander) |
+| `LLM_MODEL=qwen3.5:4b python app.py` | Weboberfläche mit Qwen statt Llama (Standard ist Llama) |
 | `python rag.py` | Chatbot im Terminal |
 | `python evaluate.py` | Stellt alle Fragen aus `testfragen.csv` und speichert die Antworten in `ergebnisse.csv` |
+| `LLM_MODEL=qwen3.5:4b python evaluate.py ergebnisse_qwen.csv` | Auswertung mit Qwen in eigener Datei |
+| `python chunk_test.py` | Vergleicht Abschnittsgrößen (nur Suche) |
 
 Eigene Dokumente: PDFs in den Ordner `data/` legen und `python build_index.py` erneut ausführen.
 
@@ -93,18 +102,21 @@ Eigene Dokumente: PDFs in den Ordner `data/` legen und `python build_index.py` e
 ├── rag.py             # Hybrid-Suche + Antwort ohne/mit RAG
 ├── app.py             # Weboberfläche (Gradio)
 ├── evaluate.py        # automatische Auswertung
+├── chunk_test.py      # Vergleich der Abschnittsgrößen
 ├── testfragen.csv     # 33 Testfragen mit richtiger Antwort und Fundstelle
-├── bewertung.csv      # Antworten + manuelle Bewertung
+├── bewertung.csv      # Antworten + manuelle Bewertung (Llama)
+├── bewertung_qwen.csv # Antworten + manuelle Bewertung (Qwen)
 └── notizen.md         # Projekttagebuch: Entscheidungen und Beobachtungen
 ```
 
 ## Grenzen
 
-- Kleines Modell (3B): zieht einfache Schlussfolgerungen nicht sicher und verwechselt ähnliche Regeln.
+- Kleine Modelle (3B und 4B): ziehen Schlussfolgerungen nicht immer sicher und verwechseln ähnliche Regeln oder Module.
 - Quellenangaben des Modells sind teilweise falsch.
 - Tabellen (z. B. im Modulhandbuch) verlieren beim Auslesen ihre Struktur.
 - Das System kennt nur die Dokumente im Ordner `data/` – sind sie veraltet, sind es auch die Antworten.
 - Kleine Testmenge (33 Fragen), manuell von einer Person bewertet.
+  Bei Qwen hat Claude Bewertungen vorgeschlagen, die von Hand geprüft wurden.
 
 ## Quellen
 

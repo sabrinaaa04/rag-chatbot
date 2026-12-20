@@ -2,6 +2,7 @@
 
 ## Entscheidungen
 - LLM lokal über Ollama (llama3.2:3b): kostenlos, offline lauffähig für KI-Con, Daten bleiben lokal. Nachteil: kleines Modell, schwächer als z. B. GPT-4.
+- Demo-Modell: qwen3.5:4b (läuft ebenfalls lokal), weil es mit RAG 25 statt 21 von 28 Fragen richtig beantwortet. Llama bleibt als Vergleich.
 - Embedding-Modell bge-m3 statt nomic-embed-text, weil die Dokumente deutsch sind (bge-m3 ist mehrsprachig).
 - FAISS IndexFlatIP mit normalisierten Vektoren = Kosinus-Ähnlichkeit, exakte Suche (bei ~700 Abschnitten schnell genug).
 - Chunking: 800 Zeichen, 150 Überlappung, pro Seite (damit Quelle + Seitenzahl bekannt sind).
@@ -39,7 +40,14 @@
   Hybrid-Suche + TOP_K = 6 abgelehnt. Richtige Stelle (MHB S. 45) nur noch auf Platz 6/6.
   → Mehr Kontext = mehr Störtext für kleines Modell. → Systematische Auswertung nötig, um Varianten fair zu vergleichen.
 - Größeres Modell: qwen2.5:3b ließ sich wegen instabilem Internet nicht laden; stattdessen qwen3.5:4b gewählt
-  (passt zu 8 GB RAM), Download läuft.
+  (passt zu 8 GB RAM) und vollständig ausgewertet (siehe Auswertung).
+
+## Qwen 3.5 (4B) – erster Test
+- Zwei Fragen, an denen Llama gescheitert ist, beantwortet Qwen richtig:
+- Wiederholung Modulprüfung: „unendlich oft“ (PO S. 12: Wiederholbarkeit nicht eingeschränkt). Llama lehnte mit strengem Prompt ab, mit lockerem Prompt sagte es fälschlich „nur einmal“.
+- Credit Points AIS: 5 CP (MHB S. 45). Ohne RAG erfindet Qwen „6 CP“.
+- Kein Denkprozess sichtbar (think=False wirkt), Quellen werden im Satz zitiert.
+- Ausnahmen (Externes Semester, Bachelorarbeit) erwähnt Qwen nicht.
 
 ## Auswertung
 - Testset: 33 Fragen (19 Prüfungsordnung, 9 Modulhandbuch, 5 Fangfragen) mit richtiger Antwort und Fundstelle
@@ -65,6 +73,34 @@
   kein sicherer Beweis.
 - Hit@k unterschätzt manchmal: Frage 23 richtig beantwortet, obwohl die erwartete Seite fehlte
   (Info stand auch auf einer anderen Seite).
+- Modellvergleich (28 beantwortbare Fragen, gleiche Hybrid-Suche, gleicher Prompt, bewertung_qwen.csv):
+
+  | Variante | richtig | falsch | abgelehnt |
+  |---|---|---|---|
+  | Llama 3.2 (3B) ohne RAG | 0 | 17 | 11 |
+  | Llama 3.2 (3B) mit RAG | 21 | 2 | 5 |
+  | Qwen 3.5 (4B) ohne RAG | 3 | 24 | 1 |
+  | Qwen 3.5 (4B) mit RAG | 25 | 1 | 2 |
+
+  → Qwen löst alle 6 Fragen, an denen Llama trotz gefundener Seite scheiterte. Die Suche war gleich,
+  also bestätigt das: Der Engpass war das Sprachmodell.
+  → Ohne RAG erfindet Qwen mehr als Llama (24 statt 17 falsch). Ein stärkeres Modell ersetzt RAG nicht.
+  → 3 richtige Antworten ohne RAG (Fragen 6, 8, 10) sind allgemein geraten, nicht aus den Dokumenten.
+- Bewertung Qwen: Vorschläge von Claude, von Hand geprüft.
+- Fangfragen Qwen: mit RAG 5/5 korrekt abgelehnt, ohne RAG nur 1/5.
+- Fehler von Qwen mit RAG: Frage 21 falsch (nennt einen Modulbeauftragten aus einem anderen Modul, obwohl die richtige
+  Seite auf Platz 1 stand), Frage 23 abgelehnt, obwohl die Info gefunden wurde (Llama löste beide),
+  Frage 28 abgelehnt, weil die Seite nicht gefunden wurde.
+- Chunk-Größe (nur Suche, Hybrid, 28 Fragen, Überlappung je ca. 19 %):
+
+  | Vergleich | 400 | 800 | 1200 |
+  |---|---|---|---|
+  | gleiche Anzahl (k = 6) | 27/28 | 26/28 | 27/28 |
+  | gleiche Textmenge (ca. 4800 Zeichen, k = 12/6/4) | 28/28 | 26/28 | 24/28 |
+
+  → Kleine Abschnitte finden bei gleicher Textmenge mehr richtige Seiten. Unterschied klein (wenige Fragen),
+  und k = 12 deckt mehr Seiten ab. Antwortqualität nicht getestet.
+  → Entscheidung: 800 bleibt, damit alle Auswertungen vergleichbar sind.
 
 ## Generalisierung / Grenzen
 - Kopfzeilen-Regex war auf die zwei HSD-PDFs zugeschnitten (Überanpassung an Entwicklungsdaten).
@@ -78,7 +114,8 @@
 
 ## Offene Punkte
 - Hybrid-Suche testen ✅ erledigt
-- Generierungsfehler: besserer Prompt ✅ getestet (lockerer Prompt halluziniert → verworfen); anderes Modell → Qwen 3.5 (4B) testen
+- Generierungsfehler: besserer Prompt ✅ getestet (lockerer Prompt halluziniert → verworfen); anderes Modell ✅ Qwen 3.5 (4B) getestet (25 statt 21 richtig)
+- Chunk-Größe vergleichen ✅ erledigt (nur Suche); offen: 400 Zeichen auch mit Sprachmodell testen
 - Claude als Cloud-Modell zum Vergleich (Obergrenze)
 - Generalisierungstest mit einer PO einer anderen Hochschule (nach dem Training des Modells veröffentlicht)
 - Abschnitte an Paragrafen-Grenzen schneiden

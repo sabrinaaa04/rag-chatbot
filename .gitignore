@@ -224,3 +224,4 @@ __marimo__/
 
 index.faiss
 chunks.json
+.DS_Store
