@@ -2,8 +2,7 @@
 
 Ein Chatbot, der Fragen zu Dokumenten beantwortet, die ein Sprachmodell beim Training nie gesehen hat,
 am Beispiel der Prüfungsordnung und des Modulhandbuchs des Studiengangs DAISY (Hochschule Düsseldorf).
-Das System läuft vollständig lokal und offline.
-
+Das System läuft lokal und offline mit Qwen. Optional kann Claude Sonnet 5.6 über die Cloud genutzt werden.
 Projekt im Modul *Advances in Intelligent Systems* (WiSe 2026/27, Prof. Dr. Dennis Müller), Hochschule Düsseldorf.
 
 ## Motivation
@@ -28,7 +27,7 @@ PDFs ─► Text pro Seite ─► Abschnitte (800 Zeichen, 150 Überlappung)
                                    ▼
 Frage ─► Hybrid-Suche (abwechselnd Treffer aus beiden Listen, Top 6)
                                    ▼
-          Sprachmodell (Qwen 3.5 4B oder Llama 3.2 3B) ─► Antwort + Quellenangabe
+                    Sprachmodell (Qwen 3.5 4B lokal oder Claude Sonnet 5.6) ─► Antwort + Quellenangabe
 ```
 
 - **Lokal mit Ollama:** kostenlos, offline lauffähig, Dokumente verlassen den Rechner nicht.
@@ -37,6 +36,8 @@ Frage ─► Hybrid-Suche (abwechselnd Treffer aus beiden Listen, Top 6)
   verwenden (z. B. „DAISY“ vs. „der unter § 1 aufgeführte Studiengang“). BM25 findet exakte Begriffe.
 - **Strenger Prompt:** Das Modell soll ablehnen, wenn die Antwort nicht in den Abschnitten steht –
   bei Regelwerken ist keine Antwort besser als eine falsche.
+- **Chat mit Verlauf:** Nachfragen wie „Und wie viele Credit Points sind das?“ werden mithilfe
+  der vorigen Fragen zu einer vollständigen Suchfrage umformuliert. Begrüßungen lösen keine Suche aus.
 
 ## Ergebnisse
 
@@ -79,16 +80,23 @@ Getestet auf macOS (Apple M1, 8 GB RAM) mit Python 3.11.
    ```bash
    python build_index.py
    ```
+4. **Optional: Claude als Cloud-Modell.** Dafür braucht man einen API-Schlüssel aus der
+   [Claude Console](https://platform.claude.com) (kostenpflichtig, wenige Cent pro Frage).
+   Den Schlüssel als Umgebungsvariable setzen, **nie** in eine Datei im Repository schreiben:
+   ```bash
+   export ANTHROPIC_API_KEY="..."
+   ```
+   Ohne Schlüssel läuft alles weiter mit den lokalen Modellen.
 
 ## Nutzung
 
 | Befehl | Was passiert |
 |---|---|
-| `python app.py` | Startet die Weboberfläche unter http://127.0.0.1:7860 (Antworten ohne/mit RAG nebeneinander) |
-| `LLM_MODEL=qwen3.5:4b python app.py` | Weboberfläche mit Qwen statt Llama (Standard ist Llama) |
+| `python app.py` | Startet die Weboberfläche unter http://127.0.0.1:7860 mit drei Tabs: Chat, Vergleich ohne/mit RAG und eigenes PDF. Das Sprachmodell (Qwen lokal oder Claude in der Cloud) wird oben gewählt. |
 | `python rag.py` | Chatbot im Terminal |
 | `python evaluate.py` | Stellt alle Fragen aus `testfragen.csv` und speichert die Antworten in `ergebnisse.csv` |
 | `LLM_MODEL=qwen3.5:4b python evaluate.py ergebnisse_qwen.csv` | Auswertung mit Qwen in eigener Datei |
+| `LLM_MODEL=claude-sonnet-5-6 python evaluate.py ergebnisse_claude.csv` | Auswertung mit Claude Sonnet 5.6 (Cloud, braucht API-Schlüssel) |
 | `python chunk_test.py` | Vergleicht Abschnittsgrößen (nur Suche) |
 
 Eigene Dokumente: PDFs in den Ordner `data/` legen und `python build_index.py` erneut ausführen.
@@ -100,7 +108,9 @@ Eigene Dokumente: PDFs in den Ordner `data/` legen und `python build_index.py` e
 ├── ingest.py          # PDFs einlesen, Kopfzeilen entfernen, in Abschnitte zerlegen
 ├── build_index.py     # Embeddings berechnen, FAISS-Index speichern
 ├── rag.py             # Hybrid-Suche + Antwort ohne/mit RAG
-├── app.py             # Weboberfläche (Gradio)
+├── app.py             # Weboberfläche (Gradio): Chat, Vergleich, eigenes PDF
+├── design.py          # Aussehen der Oberfläche (Farben, Kopfbereich, Eule)
+├── assets/eule.svg    # Maskottchen der Oberfläche
 ├── evaluate.py        # automatische Auswertung
 ├── chunk_test.py      # Vergleich der Abschnittsgrößen
 ├── testfragen.csv     # 33 Testfragen mit richtiger Antwort und Fundstelle
@@ -117,6 +127,9 @@ Eigene Dokumente: PDFs in den Ordner `data/` legen und `python build_index.py` e
 - Das System kennt nur die Dokumente im Ordner `data/` – sind sie veraltet, sind es auch die Antworten.
 - Kleine Testmenge (33 Fragen), manuell von einer Person bewertet.
   Bei Qwen hat Claude Bewertungen vorgeschlagen, die von Hand geprüft wurden.
+- Fragen, die das ganze Dokument brauchen (z. B. „Wie viele Module gibt es?“), sind nicht beantwortbar,
+  weil nur 6 Abschnitte abgerufen werden. Das System lehnt sie korrekt ab.
+- Bei Fragen in einer anderen Sprache als die Dokumente (z. B. Englisch) findet die Suche schlechter.
 
 ## Quellen
 

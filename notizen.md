@@ -11,6 +11,17 @@
 - Strenger Prompt: nur aus den Abschnitten antworten, sonst feste Ablehnungsformel.
 - Sprachmodell und Suchmodus per Umgebungsvariable wählbar (LLM_MODEL, SEARCH_MODE), damit Varianten ohne Code-Änderung verglichen werden können.
 - Weboberfläche mit Gradio: Antwort ohne/mit RAG nebeneinander + gefundene Textstellen; app.py ruft nur Funktionen aus rag.py auf (Oberfläche und Logik getrennt).
+- Optional Claude Sonnet 5.6 über die Anthropic-API als großes Cloud-Modell (Obergrenze zum Vergleich).
+  Qwen bleibt Standard, weil es offline läuft und die Daten lokal bleiben. Bei Claude werden Frage und
+  gefundene Abschnitte an Anthropic gesendet (Hinweis in der Oberfläche). API-Schlüssel nur als
+  Umgebungsvariable, nie im Repo.
+- Echter Chat statt einzelner Fragen: Nachfragen werden mit den letzten 2 Fragen und Antworten zu einer
+  vollständigen Suchfrage umformuliert. Begrüßungen und Dank lösen keine Suche aus. Antworten ohne RAG
+  werden nicht als Verlauf weitergegeben, damit erfundene Inhalte nicht weiterwirken.
+- Antworten erscheinen Wort für Wort (Streaming), die Umformulierung läuft nur bei echten Nachfragen
+  → kürzere Wartezeit mit dem lokalen Modell.
+- Oberfläche neu gestaltet (Farben, Eule als Maskottchen, 3 Schritte erklärt), damit sie auf der KI-CON
+  für Studierende ansprechend und selbsterklärend ist.
 
 ## Beobachtungen
 - Ohne RAG: Modell sagt oft ehrlich „weiß ich nicht“, erfindet aber manchmal (z. B. Mensa-Preise).
@@ -48,6 +59,22 @@
 - Credit Points AIS: 5 CP (MHB S. 45). Ohne RAG erfindet Qwen „6 CP“.
 - Kein Denkprozess sichtbar (think=False wirkt), Quellen werden im Satz zitiert.
 - Ausnahmen (Externes Semester, Bachelorarbeit) erwähnt Qwen nicht.
+
+## Chat-Tests Qwen vs. Claude (29.12., Stichproben, keine systematische Auswertung)
+- „hallo“ wurde anfangs mit der Regelstudienzeit beantwortet, weil die vorige Frage mitgesucht wurde
+  und der strenge Prompt griff → eigener Chat-Prompt + Umformulierung der Frage gelöst.
+- „Wer ist für Advances in Intelligent Systems verantwortlich?“: im Chat beantworten beide richtig
+  (Dennis Müller). In der Auswertung nannte Qwen einen falschen Namen → Ergebnis hängt vom Prompt ab.
+- „Wie viele Credit Points habe ich nach drei Semestern?“: Claude richtig (90 CP = 3 × 30 CP).
+  Qwen einmal falsch (180 CP, obwohl es selbst 30 CP pro Semester nennt), einmal abgelehnt.
+  Gleiche Textstelle (PO S. 20) → Generierungsfehler. Kleines Modell scheitert am Verknüpfen/Rechnen,
+  und seine Antworten sind bei schweren Fragen nicht stabil.
+- „Wie viele Module gibt es?“: beide lehnen ab. Grenze von RAG, nicht des Modells: Mit 6 Abschnitten
+  sieht das Modell nie das ganze Dokument.
+- „How often can I retake a failed exam?“ (Englisch): Die Suche findet die allgemeine Regel (PO S. 12)
+  nicht, nur Bachelorarbeit/Kolloquium. Qwen klingt vollständig, ist es aber nicht. Claude sagt ehrlich,
+  dass für Modulprüfungen nichts in den Abschnitten steht.
+  → Größeres Modell gibt eher zu, wenn die Abschnitte nur teilweise passen.
 
 ## Auswertung
 - Testset: 33 Fragen (19 Prüfungsordnung, 9 Modulhandbuch, 5 Fangfragen) mit richtiger Antwort und Fundstelle
@@ -111,11 +138,14 @@
 - Nicht unterstützt / schwierig: eingescannte PDFs (keine OCR), Tabellen, passwortgeschützte PDFs, andere Formate.
 - Veraltete Dokumente: Für die PO gibt es eine Änderungssatzung (§ 17 Abs. 7) → System kennt nur, was in data/ liegt.
 - Fremde PDFs nicht ins öffentliche Repo laden, nur verlinken.
+- Fragen über das ganze Dokument (Anzahl, Übersicht) nicht beantwortbar, weil nur Top 6 abgerufen werden.
+- Fragen in einer anderen Sprache als die Dokumente: Suche schlechter (besonders BM25, das exakte Wörter braucht).
 
 ## Offene Punkte
 - Hybrid-Suche testen ✅ erledigt
 - Generierungsfehler: besserer Prompt ✅ getestet (lockerer Prompt halluziniert → verworfen); anderes Modell ✅ Qwen 3.5 (4B) getestet (25 statt 21 richtig)
 - Chunk-Größe vergleichen ✅ erledigt (nur Suche); offen: 400 Zeichen auch mit Sprachmodell testen
-- Claude als Cloud-Modell zum Vergleich (Obergrenze)
+- Claude als Cloud-Modell ✅ eingebaut und im Chat getestet; offen: vollständige Auswertung mit evaluate.py (ergebnisse_claude.csv)
+- Testfragen ergänzen, die Schlussfolgern/Rechnen brauchen (z. B. CP nach drei Semestern), weil sich dort Modelle unterscheiden
 - Generalisierungstest mit einer PO einer anderen Hochschule (nach dem Training des Modells veröffentlicht)
 - Abschnitte an Paragrafen-Grenzen schneiden
