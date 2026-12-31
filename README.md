@@ -42,7 +42,7 @@ Frage ─► Hybrid-Suche (abwechselnd Treffer aus beiden Listen, Top 6)
 ## Ergebnisse
 
 Auswertung mit 33 Testfragen (28 beantwortbar, 5 Fangfragen), manuell bewertet
-(siehe `bewertung.csv` für Llama und `bewertung_qwen.csv` für Qwen):
+(siehe `bewertung.csv` für Llama, `bewertung_qwen.csv` für Qwen und `bewertung_claude.csv` für Claude):
 
 | 28 beantwortbare Fragen | richtig | falsch | abgelehnt |
 |---|---|---|---|
@@ -50,11 +50,14 @@ Auswertung mit 33 Testfragen (28 beantwortbar, 5 Fangfragen), manuell bewertet
 | Llama 3.2 (3B) mit RAG | 21 | 2 | 5 |
 | Qwen 3.5 (4B) ohne RAG | 3 | 24 | 1 |
 | Qwen 3.5 (4B) mit RAG | **25** | **1** | **2** |
+| Claude Sonnet 5.6 (Cloud) ohne RAG | 4 | 18 | 6 |
+| Claude Sonnet 5.6 (Cloud) mit RAG | **28** | **0** | **0** |
 
-- Fangfragen: mit RAG lehnen beide Modelle alle 5 korrekt ab. Ohne RAG lehnt Llama 2 ab, Qwen nur 1.
-- Die Suche findet in 26 von 28 Fällen die richtige Seite (Hit@6 = 93 %).
-- Bei Llama sind 6 von 7 Fehlern **Generierungsfehler**: Die richtige Stelle wurde gefunden,
-  aber nicht genutzt. Qwen löst alle 6 davon, macht aber 2 neue Fehler.
+- Fangfragen: mit RAG lehnen alle drei Modelle alle 5 korrekt ab. Ohne RAG lehnt Llama 2 ab, Claude 1, Qwen keine.
+- Die Suche findet in 26 von 28 Fällen die erwartete Seite (Hit@6 = 93 %). Bei den anderen 2 stand
+  die Antwort auf einer anderen gefundenen Seite (Inhaltsverzeichnis).
+- Alle 7 Fehler von Llama sind **Generierungsfehler**: Die Antwort stand in den gefundenen Abschnitten,
+  wurde aber nicht genutzt. Qwen löst 6 davon, macht aber 2 neue Fehler. Claude löst alle.
 - **Abschnittsgröße** (nur Suche, gleiche Textmenge): 400 Zeichen 28/28, 800 Zeichen 26/28, 1200 Zeichen 24/28
   richtige Seiten. Bei 28 Fragen ist das nur ein Hinweis.
 
@@ -116,6 +119,7 @@ Eigene Dokumente: PDFs in den Ordner `data/` legen und `python build_index.py` e
 ├── testfragen.csv     # 33 Testfragen mit richtiger Antwort und Fundstelle
 ├── bewertung.csv      # Antworten + manuelle Bewertung (Llama)
 ├── bewertung_qwen.csv # Antworten + manuelle Bewertung (Qwen)
+├── bewertung_claude.csv # Antworten + manuelle Bewertung (Claude)
 └── notizen.md         # Projekttagebuch: Entscheidungen und Beobachtungen
 ```
 
@@ -126,7 +130,8 @@ Eigene Dokumente: PDFs in den Ordner `data/` legen und `python build_index.py` e
 - Tabellen (z. B. im Modulhandbuch) verlieren beim Auslesen ihre Struktur.
 - Das System kennt nur die Dokumente im Ordner `data/` – sind sie veraltet, sind es auch die Antworten.
 - Kleine Testmenge (33 Fragen), manuell von einer Person bewertet.
-  Bei Qwen hat Claude Bewertungen vorgeschlagen, die von Hand geprüft wurden.
+  Bei Qwen und Claude hat Claude Bewertungen vorgeschlagen, die von Hand geprüft wurden.
+- Der Chat nutzt einen anderen Prompt als die Auswertung. Die Ergebnisse gelten daher nicht direkt für den Chat.
 - Fragen, die das ganze Dokument brauchen (z. B. „Wie viele Module gibt es?“), sind nicht beantwortbar,
   weil nur 6 Abschnitte abgerufen werden. Das System lehnt sie korrekt ab.
 - Bei Fragen in einer anderen Sprache als die Dokumente (z. B. Englisch) findet die Suche schlechter.

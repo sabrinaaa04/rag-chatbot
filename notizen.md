@@ -93,8 +93,9 @@
 
 - Fangfragen: mit RAG (beide Varianten) 5/5 korrekt abgelehnt; ohne RAG 3 halluziniert
   (z. B. „HSD = Hochschule für Sanitätsdienste“, erfundene Bedeutung von DAISY).
-- Fehleranalyse Hybrid: 6 von 7 Fehlern sind Generierungsfehler (richtige Seite gefunden, Modell nutzt sie nicht),
-  nur 1 Retrieval-Fehler. Nur Vektorsuche: 8 von 10 Generierungsfehler. → Engpass ist das Sprachmodell, nicht die Suche.
+- Fehleranalyse Hybrid: alle 7 Fehler sind Generierungsfehler. Frage 28 zählte zuerst als Retrieval-Fehler,
+  die Antwort stand aber im gefundenen Inhaltsverzeichnis. Nur Vektorsuche: 8 von 10 Generierungsfehler.
+  → Engpass ist das Sprachmodell, nicht die Suche.
 - Ablationsstudie (nur Vektor vs. Hybrid): Hybrid +3 richtige Antworten, Ablehnungen 9 → 5, aber 1 falsche Antwort mehr.
   Nicht bei jeder Frage besser (Vektor löst 2 Fragen, an denen Hybrid scheitert). Bei 28 Fragen nur ein Hinweis,
   kein sicherer Beweis.
@@ -114,10 +115,16 @@
   → Ohne RAG erfindet Qwen mehr als Llama (24 statt 17 falsch). Ein stärkeres Modell ersetzt RAG nicht.
   → 3 richtige Antworten ohne RAG (Fragen 6, 8, 10) sind allgemein geraten, nicht aus den Dokumenten.
 - Bewertung Qwen: Vorschläge von Claude, von Hand geprüft.
-- Fangfragen Qwen: mit RAG 5/5 korrekt abgelehnt, ohne RAG nur 1/5.
+- Fangfragen Qwen: mit RAG 5/5 korrekt abgelehnt, ohne RAG 0/5.
 - Fehler von Qwen mit RAG: Frage 21 falsch (nennt einen Modulbeauftragten aus einem anderen Modul, obwohl die richtige
   Seite auf Platz 1 stand), Frage 23 abgelehnt, obwohl die Info gefunden wurde (Llama löste beide),
-  Frage 28 abgelehnt, weil die Seite nicht gefunden wurde.
+  Frage 28 abgelehnt, obwohl das Semester im gefundenen Inhaltsverzeichnis stand (MHB S. 2).
+- Claude Sonnet 5.6 (gleiche Suche, gleicher Prompt, bewertung_claude.csv): mit RAG 28/28 richtig,
+  ohne RAG 4 richtig, 18 falsch, 6 abgelehnt. Fangfragen: mit RAG 5/5 abgelehnt, ohne RAG 1/5.
+  → Auch das große Modell braucht RAG, gibt ohne RAG aber öfter als Qwen zu, dass es etwas nicht weiß (6 statt 1).
+  → Bewertung: Vorschläge von Claude, von Hand geprüft.
+- Bewertungsregel ohne RAG: abweichender Wert oder nur eine Spanne = falsch, keine Festlegung = abgelehnt.
+  Deshalb Qwen Frage 32 nachträglich auf falsch geändert (schätzt einen Termin).
 - Chunk-Größe (nur Suche, Hybrid, 28 Fragen, Überlappung je ca. 19 %):
 
   | Vergleich | 400 | 800 | 1200 |
@@ -145,7 +152,7 @@
 - Hybrid-Suche testen ✅ erledigt
 - Generierungsfehler: besserer Prompt ✅ getestet (lockerer Prompt halluziniert → verworfen); anderes Modell ✅ Qwen 3.5 (4B) getestet (25 statt 21 richtig)
 - Chunk-Größe vergleichen ✅ erledigt (nur Suche); offen: 400 Zeichen auch mit Sprachmodell testen
-- Claude als Cloud-Modell ✅ eingebaut und im Chat getestet; offen: vollständige Auswertung mit evaluate.py (ergebnisse_claude.csv)
+- Claude als Cloud-Modell ✅ eingebaut, im Chat getestet und vollständig ausgewertet (28/28 mit RAG)
 - Testfragen ergänzen, die Schlussfolgern/Rechnen brauchen (z. B. CP nach drei Semestern), weil sich dort Modelle unterscheiden
 - Generalisierungstest mit einer PO einer anderen Hochschule (nach dem Training des Modells veröffentlicht)
 - Abschnitte an Paragrafen-Grenzen schneiden

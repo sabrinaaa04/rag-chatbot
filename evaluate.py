@@ -1,4 +1,5 @@
 import csv
+import os
 import sys
 import time
 from rag import answer_with_rag, answer_without_rag
@@ -16,9 +17,15 @@ with open(TESTSET, encoding="utf-8") as f:
     questions = list(csv.DictReader(f))
 
 results = []
+if os.path.exists(OUTFILE):
+    with open(OUTFILE, encoding="utf-8") as f:
+        results = list(csv.DictReader(f))
+done = {r["id"] for r in results}
 start = time.time()
 
 for q in questions:
+    if q["id"] in done:
+        continue
     print(f"[{q['id']}/{len(questions)}] {q['frage']}")
     without = answer_without_rag(q["frage"])
     with_rag, hits = answer_with_rag(q["frage"])
@@ -44,10 +51,10 @@ for q in questions:
         "bewertung_mit_rag": "abgelehnt" if is_refusal(with_rag) else "",
     })
 
-with open(OUTFILE, "w", newline="", encoding="utf-8") as f:
-    writer = csv.DictWriter(f, fieldnames=results[0].keys())
-    writer.writeheader()
-    writer.writerows(results)
+    with open(OUTFILE, "w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=results[0].keys())
+        writer.writeheader()
+        writer.writerows(results)
 
 # Kurze Zusammenfassung
 answerable = [r for r in results if r["richtige_seite_gefunden"] != "-"]

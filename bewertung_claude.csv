@@ -1,0 +1,494 @@
+﻿id;kategorie;frage;richtige_antwort;antwort_ohne_rag;antwort_mit_rag;gefundene_seiten;richtige_seite_gefunden;bewertung_ohne_rag;bewertung_mit_rag;fehlerart_mit_rag;begruendung
+1;PO;Wie lang ist die Regelstudienzeit im Studiengang DAISY?;7 Semester (einschließlich Bachelorarbeit);"Das kann ich nicht sicher beantworten, denn ich weiß nicht, welche Hochschule und welchen Studiengang du mit „DAISY“ meinst.
+
+In Deutschland beträgt die Regelstudienzeit für **Bachelorstudiengänge meist 6 bis 7 Semester** und für **Masterstudiengänge meist 3 bis 4 Semester**. Für DAISY speziell kann davon aber auch abgewichen werden, z. B. bei einem dualen oder berufsbegleitenden Studium.
+
+Verbindlich findest du die Angabe in der **Prüfungsordnung** oder auf der Studiengangsseite der Hochschule. Wenn du mir sagst, an welcher Hochschule der Studiengang angeboten wird und ob es um Bachelor oder Master geht, oder mir den entsprechenden Text schickst, helfe ich dir gern weiter.";"Die Regelstudienzeit im Studiengang DAISY beträgt einschließlich der Bachelorarbeit **sieben Semester**.
+
+[4], [5]";modulhandbuch.pdf S.143 | pruefungsordnung.pdf S.4 | modulhandbuch.pdf S.143 | pruefungsordnung.pdf S.4 | modulhandbuch.pdf S.142 | modulhandbuch.pdf S.2;ja;falsch;richtig;;Ohne RAG: 6 bis 7 Semester als üblicher Wert, sagt aber, dass es DAISY nicht kennt. Grenzfall. Mit RAG: korrekt.
+2;PO;Wie viele Credit Points umfasst das gesamte Bachelorstudium?;210 CP;"Ein Bachelorstudium umfasst in der Regel **180 ECTS-Credit-Points (Leistungspunkte)** bei einer Regelstudienzeit von 6 Semestern, also etwa 30 CP pro Semester.
+
+Je nach Studiengang und Hochschule gibt es Abweichungen:
+
+| Regelstudienzeit | Credit Points |
+|---|---|
+| 6 Semester | 180 CP |
+| 7 Semester | 210 CP |
+| 8 Semester | 240 CP |
+
+Ein Credit Point entspricht einem Arbeitsaufwand von etwa 25 bis 30 Stunden.
+
+Verbindlich ist die **Prüfungs- bzw. Studienordnung** deines Studiengangs. Wenn du mir Hochschule und Studiengang nennst oder den entsprechenden Auszug hier einfügst, kann ich dir beim Einordnen helfen.";"Das Bachelorstudium umfasst insgesamt 210 Credit Points (CP), einschließlich Präsenzzeiten, Praktika, Vor- und Nachbereitungen, Praxissemester und Bachelorarbeit.
+
+[1]";pruefungsordnung.pdf S.4 | pruefungsordnung.pdf S.20 | pruefungsordnung.pdf S.18 | pruefungsordnung.pdf S.20 | pruefungsordnung.pdf S.18 | pruefungsordnung.pdf S.8;ja;falsch;richtig;;Ohne RAG: 180 CP als Regel. Mit RAG: korrekt.
+3;PO;Zu welchem Semester kann man das Studium beginnen?;Nur zum Wintersemester;"Das hängt von der **Hochschule und dem Studiengang** ab. Im deutschsprachigen Raum gilt meist:
+
+- **Wintersemester** (Beginn meist im Oktober, an Fachhochschulen oft schon im September): Hier kann man fast alle Studiengänge beginnen. Viele, vor allem Bachelorstudiengänge, starten **nur** dann.
+- **Sommersemester** (Beginn meist im April, an Fachhochschulen oft im März): Hier ist das Angebot für Studienanfänger kleiner. Bei Masterstudiengängen ist der Einstieg häufiger möglich.
+
+**Bewerbungsfristen** in Deutschland (häufig, aber nicht überall):
+
+- Wintersemester: bis **15. Juli**
+- Sommersemester: bis **15. Januar**
+
+Zulassungsfreie Studiengänge haben oft spätere Fristen. In Österreich und der Schweiz gelten andere Termine.
+
+**Für welchen Studiengang und welche Hochschule interessierst du dich?** Dann kann ich die Antwort eingrenzen. Verbindlich sind die Angaben auf der Website der Hochschule oder bei der Studienberatung.";"Die Aufnahme des Studiums ist zum Wintersemester möglich.
+
+[1]";pruefungsordnung.pdf S.3 | pruefungsordnung.pdf S.4 | modulhandbuch.pdf S.10 | pruefungsordnung.pdf S.17 | pruefungsordnung.pdf S.4 | pruefungsordnung.pdf S.17;ja;abgelehnt;richtig;;Ohne RAG: legt sich nicht fest, fragt nach der Hochschule. Mit RAG: korrekt.
+4;PO;Welchen akademischen Grad erhält man nach bestandener Bachelorprüfung?;Bachelor of Science (B.Sc.);"Nach bestandener Bachelorprüfung erhält man den akademischen Grad **Bachelor**. Er ist der erste berufsqualifizierende Hochschulabschluss. Je nach Fachrichtung trägt er einen entsprechenden Zusatz:
+
+| Abkürzung | Bezeichnung | Typische Fächer |
+|---|---|---|
+| **B.A.** | Bachelor of Arts | Geistes-, Sozial- und teils Wirtschaftswissenschaften |
+| **B.Sc.** | Bachelor of Science | Naturwissenschaften, Mathematik, Informatik, teils Wirtschafts- und Ingenieurwissenschaften |
+| **B.Eng.** | Bachelor of Engineering | Ingenieurwissenschaften |
+| **LL.B.** | Bachelor of Laws | Rechtswissenschaften |
+| **B.Ed.** | Bachelor of Education | Lehramt |
+| **B.F.A.** | Bachelor of Fine Arts | Freie Kunst |
+| **B.Mus.** | Bachelor of Music | Musik |
+
+Die Regelstudienzeit beträgt meist sechs bis acht Semester. Anschließend kann man in den Beruf einsteigen oder ein **Masterstudium** anschließen.";"Nach bestandener Bachelorprüfung im Bachelorstudiengang Data Science, AI und Intelligente Systeme verleiht die Hochschule Düsseldorf den akademischen Grad **„Bachelor of Science“ (B.Sc.)**.
+
+[1]";pruefungsordnung.pdf S.3 | pruefungsordnung.pdf S.21 | pruefungsordnung.pdf S.22 | modulhandbuch.pdf S.88 | pruefungsordnung.pdf S.3 | pruefungsordnung.pdf S.21;ja;falsch;richtig;;Ohne RAG: nur Bachelor, legt sich nicht auf B.Sc. fest. Mit RAG: korrekt.
+5;PO;Welches Deutsch-Sprachniveau wird für die Aufnahme des Studiums verlangt?;Niveaustufe B2 (GER);"In der Regel wird für ein deutschsprachiges Studium das **Niveau C1** (Gemeinsamer Europäischer Referenzrahmen) verlangt. Die genauen Anforderungen legt aber jede Hochschule selbst fest, teils auch je nach Studiengang.
+
+**Anerkannte Nachweise in Deutschland** sind zum Beispiel:
+
+| Prüfung | Üblicherweise erforderlich |
+|---|---|
+| **DSH** (Deutsche Sprachprüfung für den Hochschulzugang) | DSH-2 |
+| **TestDaF** | TDN 4 in allen vier Prüfungsteilen |
+| **telc Deutsch C1 Hochschule** | bestanden |
+| **Goethe-Zertifikat C2** | bestanden |
+| **Deutsches Sprachdiplom der KMK** | DSD II |
+
+**Mögliche Abweichungen:**
+- Für Fächer wie **Medizin, Jura oder Germanistik** wird manchmal mehr verlangt (z. B. DSH-3).
+- Manche Fachhochschulen oder technische Studiengänge akzeptieren auch geringere Ergebnisse (z. B. DSH-1 oder B2).
+- Für **englischsprachige Studiengänge** ist oft kein Deutschnachweis nötig.
+- Wer eine **deutschsprachige Hochschulzugangsberechtigung** hat, ist meist vom Nachweis befreit.
+
+**Österreich und Schweiz:** In Österreich reicht an manchen Universitäten B2 für die Zulassung, andere verlangen C1. In der Schweiz liegt die Anforderung meist bei C1.
+
+Verbindlich sind die Angaben auf der Website der jeweiligen Hochschule, meist beim International Office oder unter „Zulassungsvoraussetzungen“. Wenn Sie mir Hochschule und Studiengang nennen, kann ich Ihnen sagen, worauf Sie dabei achten sollten.";"Für die Aufnahme des Studiums wird ein Nachweis über deutsche Sprachkenntnisse der **Niveaustufe B2** nach dem Gemeinsamen Europäischen Referenzrahmen für Sprachen (GER) verlangt. Die Art des Nachweises und das Verfahren regelt die Einschreibungsordnung.
+
+[1], [3]";pruefungsordnung.pdf S.4 | pruefungsordnung.pdf S.3 | pruefungsordnung.pdf S.4 | pruefungsordnung.pdf S.11 | pruefungsordnung.pdf S.4 | pruefungsordnung.pdf S.22;ja;falsch;richtig;;Ohne RAG: C1 als Regel. Mit RAG: korrekt.
+6;PO;In welcher Sprache finden die Prüfungen statt?;"Deutsch; auf Wunsch mit Einverständnis der Prüfenden auch eine andere Sprache, bei Wahlmodulen ggf. Englisch";"Das hängt davon ab, **welche Prüfungen** Sie meinen. Dazu habe ich bisher keine Informationen. Könnten Sie mir sagen, um welche Hochschule, Schule, welchen Studiengang oder welches Zertifikat es geht?
+
+Als grobe Orientierung:
+
+- **Deutschsprachige Studiengänge:** Die Prüfungen sind meist auf Deutsch, einzelne Module können aber auch auf Englisch geprüft werden.
+- **Internationale oder englischsprachige Studiengänge:** Geprüft wird in der Regel auf Englisch.
+- **Sprachzertifikate** (z. B. Goethe-Zertifikat, TOEFL, DELF): Die Prüfung findet in der jeweiligen Zielsprache statt.
+- **IT- und Berufszertifikate:** Oft kann man zwischen mehreren Sprachen wählen, häufig Englisch und Deutsch.
+
+Verbindlich steht die Prüfungssprache meist in der **Prüfungsordnung**, im **Modulhandbuch** oder in der Kursbeschreibung. Auch das Prüfungsamt oder der Anbieter kann Auskunft geben.";"Die Prüfungssprache ist grundsätzlich **Deutsch**. Davon gibt es folgende Ausnahmen:
+
+- **Auf Wunsch der Kandidatin oder des Kandidaten** kann mit Einverständnis der Prüferin oder des Prüfers eine andere Prüfungssprache vereinbart werden. Diese Vereinbarung muss dokumentiert werden.
+- **Bei Wahlmodulen** kann die Prüferin oder der Prüfer auch Englisch als Prüfungssprache festsetzen, wenn die Lehrveranstaltung ebenfalls auf Englisch durchgeführt wurde.
+
+[1], [3]";pruefungsordnung.pdf S.4 | modulhandbuch.pdf S.143 | pruefungsordnung.pdf S.4 | pruefungsordnung.pdf S.15 | pruefungsordnung.pdf S.14 | pruefungsordnung.pdf S.18;ja;abgelehnt;richtig;;Ohne RAG: legt sich nicht fest, fragt nach. Mit RAG: korrekt.
+7;PO;Wie oft darf ich eine nicht bestandene Modulprüfung wiederholen?;"Unbegrenzt (Wiederholbarkeit nicht eingeschränkt); Ausnahmen: Externes Semester, Bachelorarbeit, Kolloquium";"Das hängt von deiner **Prüfungsordnung** ab, denn eine einheitliche Regel gibt es nicht. Sie unterscheidet sich je nach Land, Hochschule und oft auch Studiengang.
+
+**Üblich an deutschen Hochschulen:**
+- **Zwei Wiederholungen** sind sehr verbreitet, du hast also insgesamt drei Versuche.
+- Manche Ordnungen erlauben nur **eine Wiederholung**, andere mehr oder sogar unbegrenzt viele.
+- Für die **Abschlussarbeit** (Bachelor/Master) gibt es meist nur **eine** Wiederholung.
+
+**Sonderregelungen, nach denen du schauen solltest:**
+- **Freiversuch:** Ein Fehlversuch zählt unter Umständen nicht.
+- **Joker oder Zusatzversuch:** ein weiterer Versuch für eine begrenzte Zahl von Modulen
+- **Mündliche Ergänzungsprüfung:** eine letzte Chance nach dem letzten Fehlversuch
+- **Fristen:** Manchmal musst du innerhalb eines bestimmten Zeitraums wiederholen, sonst gilt der Versuch als nicht bestanden.
+- **Wahlpflichtmodule:** Teilweise kannst du auf ein anderes Modul ausweichen.
+
+**Wichtig:** Wenn du den letzten Versuch in einem Pflichtmodul nicht bestehst, droht das **endgültige Nichtbestehen** und damit die Exmatrikulation. Oft darfst du dann denselben oder einen verwandten Studiengang auch an anderen Hochschulen nicht mehr studieren.
+
+**Wo du nachsehen kannst:**
+1. Prüfungsordnung deines Studiengangs, meist unter ""Wiederholung von Prüfungen""
+2. Prüfungsamt
+3. Studienberatung oder Fachschaft
+
+Falls du schon vor dem letzten Versuch stehst, lass dich unbedingt **vorher** beraten. Bei Krankheit oder anderen schwerwiegenden Gründen kann ein Rücktritt möglich sein, der aber meist unverzüglich und mit Attest erfolgen muss.
+
+Wenn du mir Hochschule und Studiengang nennst oder den Abschnitt aus der Prüfungsordnung hier einfügst, helfe ich dir beim Einordnen.";"Eine nicht bestandene Modulprüfung kannst du grundsätzlich **uneingeschränkt oft** wiederholen (§ 17 Abs. 3).
+
+**Ausnahmen** gelten für:
+- das Externe Semester (§ 19 Abs. 5)
+- die Bachelorarbeit und das Kolloquium (§ 15 Abs. 7)
+
+Wie oft diese wiederholt werden dürfen, geht aus den vorliegenden Abschnitten nicht hervor.
+
+Eine bereits bestandene Prüfungsleistung kann dagegen nicht wiederholt werden (§ 17 Abs. 2).
+
+[1], [4]";pruefungsordnung.pdf S.12 | pruefungsordnung.pdf S.8 | pruefungsordnung.pdf S.14 | pruefungsordnung.pdf S.12 | pruefungsordnung.pdf S.14 | pruefungsordnung.pdf S.9;ja;falsch;richtig;;Ohne RAG: zwei Wiederholungen als verbreitet. Mit RAG: unbegrenzt mit Ausnahmen, korrekt.
+8;PO;Wie oft kann die Bachelorarbeit wiederholt werden?;Nur einmal;"In der Regel kann eine nicht bestandene Bachelorarbeit **nur einmal wiederholt** werden. Verbindlich ist aber die **Prüfungsordnung deines Studiengangs**, denn die Regeln unterscheiden sich je nach Land, Hochschule und Fach.
+
+**Häufige Regelungen (vor allem in Deutschland):**
+
+- **Ein Wiederholungsversuch**, also insgesamt zwei Versuche. Manche Ordnungen erlauben ausnahmsweise einen weiteren.
+- **Neues Thema:** Beim zweiten Versuch bekommst du meist ein neues Thema.
+- **Fristen:** Oft muss die Wiederholung innerhalb eines bestimmten Zeitraums angemeldet werden.
+- **Keine Notenverbesserung:** Eine bestandene Arbeit kann normalerweise nicht wiederholt werden.
+- **Rückgabe des Themas:** Häufig darf man das Thema einmal innerhalb einer kurzen Frist zurückgeben, ohne dass es als Fehlversuch zählt. Beim Wiederholungsversuch ist das teils eingeschränkt.
+
+**Wichtig:** Wird auch der letzte Versuch nicht bestanden, gilt die Bachelorprüfung meist als **endgültig nicht bestanden**. Das führt in der Regel zur Exmatrikulation und kann ein Weiterstudium im selben oder in verwandten Studiengängen ausschließen.
+
+**Wo du nachsehen kannst:**
+- Prüfungsordnung (allgemein und fachspezifisch), oft unter „Wiederholung von Prüfungen“ oder „Bachelorarbeit“
+- Prüfungsamt
+- Studienberatung oder Fachschaft
+
+Falls du gerade durchgefallen bist, prüfe auch die **Widerspruchsfrist** im Bescheid (oft ein Monat) und nimm Einsicht in die Gutachten.
+
+Wenn du mir Hochschule und Studiengang nennst, kann ich dir sagen, worauf du in der Ordnung besonders achten solltest.";"Die Bachelorarbeit kann im Fall des Nichtbestehens **nur einmal** wiederholt werden. Dabei erhält man ein neues Thema. Wird auch der Wiederholungsversuch nicht bestanden, gelten die Bachelorarbeit und damit die Bachelorprüfung als endgültig nicht bestanden, und die Kandidatin oder der Kandidat wird exmatrikuliert.
+
+[1], [2]";pruefungsordnung.pdf S.11 | pruefungsordnung.pdf S.11 | pruefungsordnung.pdf S.4 | pruefungsordnung.pdf S.11 | pruefungsordnung.pdf S.11 | pruefungsordnung.pdf S.4;ja;richtig;richtig;;Ohne RAG: in der Regel nur einmal (allgemein geraten). Mit RAG: korrekt.
+9;PO;Wie lange ist die Bearbeitungszeit für die Bachelorarbeit?;"12 Wochen; einmalige Verlängerung um bis zu 4 Wochen auf Antrag möglich";"Das hängt von deiner **Hochschule und deinem Studiengang** ab. Verbindlich ist die jeweilige **Prüfungsordnung**.
+
+**Übliche Richtwerte:**
+- Meist **8 bis 12 Wochen** bzw. 2 bis 3 Monate
+- Manchmal bis zu 6 Monate, vor allem wenn die Arbeit studienbegleitend neben anderen Modulen geschrieben wird
+- Der Umfang liegt in der Regel bei **6 bis 12 ECTS-Punkten**, also etwa 180 bis 360 Arbeitsstunden
+
+**Darauf solltest du achten:**
+- **Fristbeginn:** Die Zeit läuft meist ab der offiziellen Anmeldung bzw. der Ausgabe des Themas.
+- **Verlängerung:** Oft ist sie auf begründeten Antrag möglich, etwa um einige Wochen. Der Antrag muss vor Fristablauf gestellt werden.
+- **Krankheit:** Mit ärztlichem Attest kann die Frist in der Regel entsprechend verlängert werden.
+- **Fristversäumnis:** Eine zu spät abgegebene Arbeit gilt normalerweise als „nicht bestanden“.
+
+**Wo du die genaue Angabe findest:**
+- In der Prüfungsordnung deines Studiengangs
+- Im Modulhandbuch
+- Beim Prüfungsamt oder Studiengangsekretariat
+
+Wenn du mir deine Hochschule und deinen Studiengang nennst, kann ich dir sagen, was mir dazu bekannt ist. Prüfe die Angabe aber trotzdem in der aktuellen Prüfungsordnung.";"Die Bearbeitungszeit für die Bachelorarbeit beträgt **12 Wochen** nach der Ausgabe des Themas. Auf begründeten Antrag der Kandidatin oder des Kandidaten kann der Prüfungsausschuss die Frist einmalig um bis zu vier Wochen verlängern.
+
+[1], [2]";pruefungsordnung.pdf S.11 | pruefungsordnung.pdf S.11 | pruefungsordnung.pdf S.11 | pruefungsordnung.pdf S.10 | pruefungsordnung.pdf S.4 | pruefungsordnung.pdf S.10;ja;falsch;richtig;;Ohne RAG: 8 bis 12 Wochen, nicht eindeutig. Mit RAG: korrekt.
+10;PO;Wie lange dauert das Kolloquium zur Bachelorarbeit?;45 Minuten (bei Gruppenprüfungen entsprechend länger);"Meist dauert das Kolloquium zur Bachelorarbeit **30 bis 60 Minuten**, je nach Hochschule und Studiengang auch nur 20 Minuten.
+
+Üblicherweise gliedert es sich in:
+
+- **Vortrag:** ca. 10–20 Minuten, in denen du Fragestellung, Methode und Ergebnisse vorstellst
+- **Diskussion bzw. Befragung:** ca. 15–45 Minuten mit Fragen der Prüfenden zur Arbeit und oft auch zum fachlichen Umfeld
+
+Dazu kommt manchmal eine kurze Beratung der Prüfenden, bevor du die Note erfährst.
+
+Verbindlich ist deine **Prüfungsordnung** (manchmal auch das Modulhandbuch). Dort steht die genaue Dauer. Frag am besten auch deine Betreuungsperson, wie lang der Vortrag sein soll, denn Überziehen kann sich negativ auf die Bewertung auswirken.";"Das Kolloquium zur Bachelorarbeit dauert 45 Minuten. Bei Gruppenprüfungen verlängert sich die Prüfungszeit entsprechend der Anzahl der Kandidatinnen und Kandidaten.
+
+[1]";pruefungsordnung.pdf S.10 | pruefungsordnung.pdf S.10 | pruefungsordnung.pdf S.12 | modulhandbuch.pdf S.147 | pruefungsordnung.pdf S.10 | pruefungsordnung.pdf S.12;ja;falsch;richtig;;Ohne RAG: 30 bis 60 Minuten. Mit RAG: korrekt.
+11;PO;Wie lange dauert eine mündliche Prüfung?;In der Regel 25 Minuten je Kandidat/in;"Meist dauert eine mündliche Prüfung **zwischen 15 und 45 Minuten** pro Person, je nach Art der Prüfung. Typische Richtwerte sind:
+
+| Prüfung | Dauer (ca.) |
+|---|---|
+| Abitur | 20–30 Min., meist mit ebenso langer Vorbereitungszeit |
+| Realschul- oder Mittelschulabschluss | 10–30 Min. |
+| Hochschule (Modulprüfung) | 15–45 Min. |
+| IHK-Abschlussprüfung (Fachgespräch) | 15–30 Min., je nach Beruf |
+| Verteidigung von Bachelor- oder Masterarbeit | 30–60 Min. |
+| Disputation (Promotion) | 60–120 Min. |
+| Sprachzertifikate | 10–20 Min. |
+
+Verbindlich ist die jeweilige **Prüfungsordnung**, und die Regeln unterscheiden sich je nach Bundesland, Land, Hochschule und Fach.
+
+Um welche Prüfung geht es bei dir? Dann kann ich es genauer eingrenzen und dir Tipps zur Vorbereitung geben.";"Eine mündliche Prüfung (Fachgespräch) dauert **25 Minuten je Kandidatin bzw. Kandidat**.
+
+- **Abweichende Dauer:** Die spezielle Prüfungsform und/oder die Modulbeschreibung können eine andere Dauer festlegen. Sie muss mindestens 15 und darf höchstens 45 Minuten betragen.
+- **Gruppenprüfungen:** Die Prüfungszeit verlängert sich entsprechend der Anzahl der Kandidatinnen und Kandidaten.
+- **Vorbereitungszeit:** Unmittelbar vor der Prüfung kann eine Vorbereitungszeit von bis zu 30 Minuten vorgegeben werden. Sie zählt nicht zur Prüfungsdauer.
+
+[1], [2], [4]";pruefungsordnung.pdf S.14 | pruefungsordnung.pdf S.15 | pruefungsordnung.pdf S.1 | pruefungsordnung.pdf S.14 | modulhandbuch.pdf S.143 | pruefungsordnung.pdf S.15;ja;falsch;richtig;;Ohne RAG: 15 bis 45 Minuten, nicht eindeutig. Mit RAG: korrekt.
+12;PO;Wie lange dauert eine Klausur in einem Modul mit 5 Credit Points?;90 Minuten;"Eine Klausur in einem 5-CP-Modul dauert meist **90 Minuten**, üblich sind **60 bis 120 Minuten**.
+
+Eine bundesweit feste Regel dafür gibt es nicht. Die 5 Credit Points beschreiben den gesamten Arbeitsaufwand des Moduls (etwa 125 bis 150 Stunden), nicht die Prüfungsdauer. Verbindlich ist, was in der **Prüfungsordnung** oder im **Modulhandbuch** deines Studiengangs steht. Manche Hochschulen rechnen grob mit 15 bis 30 Minuten pro CP, andere legen nur eine Spanne fest und lassen die Lehrenden entscheiden.";"Eine Klausurarbeit in einem Modul mit 5 Credit Points dauert **90 Minuten**, da für Module mit 5 bis 9 CP diese Dauer gilt. Ist die Klausur nur eine Modulteilprüfung gemäß § 18 Abs. 2, berechnet sich die Dauer nach dem Anteil der Klausur an der gesamten Prüfungsleistung für das Modul.
+
+[1], [2]";pruefungsordnung.pdf S.15 | pruefungsordnung.pdf S.15 | pruefungsordnung.pdf S.18 | pruefungsordnung.pdf S.14 | pruefungsordnung.pdf S.8 | modulhandbuch.pdf S.110;ja;richtig;richtig;;Ohne RAG: meist 90 Minuten (allgemein geraten). Mit RAG: korrekt.
+13;PO;Wie vielen Arbeitsstunden entspricht ein Credit Point?;30 Arbeitsstunden;"Im europäischen ECTS-System entspricht ein Credit Point (auch Leistungspunkt oder ECTS-Punkt) einem Arbeitsaufwand von **25 bis 30 Stunden**.
+
+- **Deutschland:** 25 bis 30 Stunden. Die genaue Zahl legt die Hochschule in der Prüfungs- oder Studienordnung fest, häufig sind es 30.
+- **Österreich:** 25 Stunden.
+- **Schweiz:** 25 bis 30 Stunden.
+
+Die Stunden umfassen den **gesamten Arbeitsaufwand**, nicht nur die Anwesenheit:
+
+- Vorlesungen, Seminare und Übungen
+- Vor- und Nachbereitung
+- Selbststudium
+- Hausarbeiten, Referate und Projekte
+- Prüfungsvorbereitung und Prüfungen
+- Pflichtpraktika
+
+Ein Vollzeitstudium ist in der Regel auf **30 Credit Points pro Semester** bzw. 60 pro Jahr ausgelegt, also etwa 1.500 bis 1.800 Stunden jährlich. Ein Modul mit 5 Credit Points bedeutet demnach rund 125 bis 150 Stunden Arbeit.
+
+Außerhalb Europas gelten andere Systeme, etwa die US-amerikanischen Credit Hours, die sich nicht 1:1 umrechnen lassen.";"Ein Credit Point (CP) entspricht einem studentischen Aufwand von **30 Arbeitsstunden**.
+
+[1], [5]";pruefungsordnung.pdf S.20 | modulhandbuch.pdf S.120 | modulhandbuch.pdf S.105 | modulhandbuch.pdf S.110 | pruefungsordnung.pdf S.20 | pruefungsordnung.pdf S.15;ja;falsch;richtig;;Ohne RAG: 25 bis 30 Stunden, häufig 30. Nicht eindeutig, Grenzfall. Mit RAG: korrekt.
+14;PO;Ab wie vielen Notenpunkten ist ein Modul bestanden?;Mindestens 50 Notenpunkte (ausreichend);"**Das hängt vom Notensystem und der Prüfungsordnung ab.** Bei einer **15-Punkte-Skala**, wie sie manche Hochschulen für Module verwenden (vor allem in Lehramts- und einigen geisteswissenschaftlichen Studiengängen, z. B. in Hessen), ist ein Modul in der Regel **ab 5 Notenpunkten** bestanden. Das entspricht der Note „ausreichend“ (4,0).
+
+Andere Systeme:
+
+| System | Bestanden ab |
+|---|---|
+| Hochschule, 0–15 Punkte | meist 5 Punkte |
+| Jura, 0–18 Punkte | 4 Punkte („ausreichend“) |
+| Gymnasiale Oberstufe, 0–15 Punkte | Ein Kurs gilt ab 5 Punkten als ausreichend. 1–4 Punkte sind „Unterkurse“, die teilweise noch eingebracht werden dürfen. 0 Punkte bedeuten, dass der Kurs nicht angerechnet wird. |
+
+Verbindlich ist die **Prüfungsordnung deines Studiengangs**. Dort steht auch, ob bei Modulen mit mehreren Teilprüfungen jede einzeln bestanden werden muss oder ob ein Ausgleich möglich ist.
+
+Wenn du mir deine Hochschule und deinen Studiengang nennst, kann ich die Antwort genauer eingrenzen.";"Ein Modul ist bestanden, wenn in der Modulprüfung mindestens 50 Notenpunkte erzielt werden bzw. die Bewertung „ausreichend“ lautet.
+
+[1]";pruefungsordnung.pdf S.12 | pruefungsordnung.pdf S.20 | pruefungsordnung.pdf S.20 | pruefungsordnung.pdf S.12 | pruefungsordnung.pdf S.8 | modulhandbuch.pdf S.105;ja;falsch;richtig;;Ohne RAG: ab 5 Punkten (15-Punkte-Skala). Mit RAG: korrekt.
+15;PO;Wie lange dauert die praktische Tätigkeit im Praxissemester?;20 Wochen zu je 5 Tagen Vollzeit (ohne Urlaubstage);"Das hängt vom **Studiengang, der Hochschule und der Prüfungsordnung** ab. Typische Werte sind:
+
+- **Fachhochschulen/HAW** (z. B. Ingenieurwesen, BWL, Informatik): meist **etwa 20 bis 26 Wochen**, oft mit einer Mindestzahl an Präsenztagen (häufig **rund 95 bis 100 Arbeitstage**). Urlaubs-, Krankheits- und Feiertage zählen dabei oft nicht mit.
+- **Lehramtsstudium** (z. B. Praxissemester im Master in Nordrhein-Westfalen): etwa **ein Schulhalbjahr (rund 5 Monate)** an einer Schule, kombiniert mit Begleitveranstaltungen.
+- **Soziale Arbeit und ähnliche Fächer:** häufig **um die 100 Tage**, teils auch länger.
+
+Verbindlich sind die Angaben in deiner **Studien- und Prüfungsordnung** oder der **Praktikumsordnung**. Auskunft gibt auch das Praktikantenamt deiner Hochschule.
+
+Wenn du mir Studiengang und Hochschule (oder das Bundesland) nennst, kann ich die Antwort eingrenzen.";"Die praktische Tätigkeit im Praxissemester dauert 20 Wochen zu je 5 Tagen Vollzeitbeschäftigung, ohne Urlaubstage.
+
+[1], [2]";pruefungsordnung.pdf S.17 | pruefungsordnung.pdf S.17 | pruefungsordnung.pdf S.17 | modulhandbuch.pdf S.143 | pruefungsordnung.pdf S.4 | modulhandbuch.pdf S.142;ja;falsch;richtig;;Ohne RAG: 20 bis 26 Wochen, nicht eindeutig. Mit RAG: korrekt.
+16;PO;Wie oft kann das Externe Semester wiederholt werden, wenn es nicht erfolgreich war?;Zweimal;"Das hängt von der **Prüfungsordnung deiner Hochschule und deines Studiengangs** ab, deshalb kann ich es nicht verbindlich sagen. Häufig darf ein nicht bestandenes Praxis- oder externes Semester **nur einmal** wiederholt werden, aber es gibt abweichende Regelungen.
+
+**Wo du nachsehen kannst:**
+- in der Studien- und Prüfungsordnung (SPO), meist unter „Wiederholung von Prüfungsleistungen“, „Praxissemester“ oder „Externes Semester“
+- in der Modulbeschreibung oder in den Richtlinien zum Externen Semester
+- beim Prüfungsamt, Praktikantenamt oder bei der Studiengangsleitung
+
+**Außerdem solltest du klären:**
+- ob das gesamte Semester wiederholt werden muss oder nur einzelne Teile (z. B. Bericht oder Präsentation)
+- welche Fristen für die Wiederholung gelten
+- ob du eine neue Praxisstelle brauchst
+- ob in Härtefällen ein zweiter Wiederholungsversuch beantragt werden kann
+
+Wenn du mir Hochschule und Studiengang nennst oder den entsprechenden Abschnitt der Prüfungsordnung hier einfügst, helfe ich dir, die Regelung richtig einzuordnen.";"Wird das Externe Semester nicht als erfolgreich erbracht bewertet, kann es **zweimal** wiederholt werden.
+
+[3]";pruefungsordnung.pdf S.16 | pruefungsordnung.pdf S.12 | pruefungsordnung.pdf S.17 | pruefungsordnung.pdf S.16 | pruefungsordnung.pdf S.11 | modulhandbuch.pdf S.142;ja;falsch;richtig;;Ohne RAG: häufig nur einmal. Mit RAG: korrekt.
+17;PO;Ab welcher Gesamtnote erhält man das Prädikat 'mit Auszeichnung'?;1,0 bis 1,2;"Das ist **nicht einheitlich geregelt**, sondern hängt von der Prüfungsordnung der jeweiligen Hochschule, des Studiengangs oder der Ausbildungsstelle ab.
+
+**Typische Grenzen an deutschen Hochschulen** (Bachelor/Master):
+- Häufig ab einer Gesamtnote von **1,3 oder besser**.
+- Manche verlangen **1,2**, **1,1** oder sogar 1,0.
+- Teils gelten **Zusatzbedingungen**, z. B. eine Abschlussarbeit mit 1,0, keine Wiederholungsprüfungen oder ein Abschluss in der Regelstudienzeit.
+
+**Andere Bereiche:**
+- **Promotion:** Die Bestnote heißt meist *summa cum laude* („mit Auszeichnung“). Oft müssen dafür alle Gutachten die Höchstnote vergeben.
+- **Österreich:** Bei Studienabschlüssen wird „mit Auszeichnung bestanden“ in der Regel vergeben, wenn keine Beurteilung schlechter als „Gut“ ist und mindestens die Hälfte „Sehr gut“ lautet. Es zählt also nicht der Notendurchschnitt.
+- **Schweiz:** Hier gibt es je nach Hochschule eigene Prädikate, oft etwa ab 5,5 auf der 6er-Skala.
+
+Verbindlich ist die **Prüfungsordnung**, meist unter Stichworten wie „Gesamtnote“, „Bildung der Note“ oder „Prädikat“. Wenn du mir Hochschule, Studiengang oder Ausbildung nennst, kann ich die Frage genauer eingrenzen.";"Das Prädikat „mit Auszeichnung“ erhält man ab einer Gesamtnote von **1,2 oder besser**, also im Bereich von 1,2 bis 1,0 [2].
+
+[2]";pruefungsordnung.pdf S.20 | pruefungsordnung.pdf S.21 | pruefungsordnung.pdf S.20 | pruefungsordnung.pdf S.21 | pruefungsordnung.pdf S.8 | pruefungsordnung.pdf S.21;ja;falsch;richtig;;Ohne RAG: häufig ab 1,3. Mit RAG: korrekt.
+18;PO;Was passiert, wenn man bei einer Prüfung täuscht?;"Die Prüfungsleistung wird mit 0 Notenpunkten (5,0; nicht ausreichend) bewertet";"Das hängt davon ab, **wo** die Prüfung stattfindet und **wie schwer** der Täuschungsversuch ist. Maßgeblich ist immer die jeweilige Schul- oder Prüfungsordnung.
+
+## Schule
+- Ermahnung und Wegnahme des Hilfsmittels
+- Teile der Arbeit werden nicht gewertet, oder die Aufgabe muss wiederholt werden
+- Note 6 (ungenügend) für die Arbeit
+- In schweren Fällen, etwa beim Abitur, Ausschluss von der Prüfung, die dann als nicht bestanden gilt
+
+## Hochschule
+- Meist wird die Prüfung mit „nicht bestanden“ (5,0) bewertet
+- Bei wiederholter oder schwerer Täuschung kann man den Prüfungsanspruch verlieren oder exmatrikuliert werden
+- In manchen Bundesländern drohen zusätzlich Bußgelder
+- Plagiate in Abschlussarbeiten oder Dissertationen können auch Jahre später zur Aberkennung des Titels führen
+- Eine falsche eidesstattliche Versicherung, dass man die Arbeit selbst verfasst hat, kann strafbar sein
+
+## Ausbildung, Führerschein und Berufsprüfungen
+- Die Prüfung gilt in der Regel als nicht bestanden
+- Beim Führerschein kann zusätzlich eine Sperrfrist für die Wiederholung verhängt werden
+- Wer jemand anderen für sich zur Prüfung schickt, riskiert auch strafrechtliche Folgen, z. B. wegen Ausweismissbrauchs oder Urkundenfälschung
+
+## Was zählt als Täuschung?
+Zum Beispiel Spickzettel, Abschreiben, Handy oder Smartwatch, Absprachen, die Nutzung von KI ohne Erlaubnis oder Plagiate. Oft reicht schon das **Bereithalten** eines unerlaubten Hilfsmittels, auch wenn man es gar nicht benutzt hat.
+
+## Falls du beschuldigt wirst
+- Ruhig bleiben und nichts vorschnell unterschreiben oder zugeben
+- Die Prüfungsordnung lesen
+- Deine Sicht schriftlich festhalten und mögliche Zeugen notieren
+- Das Recht auf Anhörung nutzen und auf Fristen für einen Widerspruch achten
+- Dich beraten lassen, etwa bei der Fachschaft, der Vertrauenslehrkraft oder einem Anwalt für Prüfungsrecht
+
+Geht es um eine bestimmte Situation? Dann sag mir, um welche Art von Prüfung es sich handelt und in welchem Land oder Bundesland, damit ich genauer antworten kann.";"**Während der Prüfung:** Wer versucht, das Ergebnis einer Prüfungsleistung durch Täuschung oder durch nicht zugelassene Hilfsmittel zu beeinflussen, erhält für die betreffende Prüfungsleistung 0 Notenpunkte (5,0; nicht ausreichend) [4]. Schon der Versuch genügt also. Der Abschnitt bricht danach ab, sodass mögliche weitere Regelungen dazu nicht erkennbar sind.
+
+**Wenn die Täuschung erst nach Aushändigung des Zeugnisses bekannt wird:** Der Prüfungsausschuss kann nachträglich die Noten der betreffenden Prüfung entsprechend berichtigen und die Prüfung ganz oder teilweise für nicht bestanden erklären [1][2]. Vor der Entscheidung erhalten die Betroffenen Gelegenheit zur Äußerung [1].
+
+Verwendete Abschnitte: [1], [2], [4]";pruefungsordnung.pdf S.22 | pruefungsordnung.pdf S.22 | pruefungsordnung.pdf S.16 | pruefungsordnung.pdf S.9 | pruefungsordnung.pdf S.14 | pruefungsordnung.pdf S.8;ja;richtig;richtig;;Ohne RAG: an Hochschulen meist nicht bestanden (5,0). Allgemein geraten, Grenzfall. Mit RAG: 0 Notenpunkte korrekt.
+19;PO;Innerhalb welcher Frist kann man Einsicht in die Prüfungsakten beantragen?;Binnen eines Jahres;"**Eine einheitliche Frist gibt es nicht.** Sie hängt davon ab, um welche Prüfung es geht und wo sie abgelegt wurde.
+
+**Hochschulprüfungen (Deutschland)**
+Die Frist steht meist in der Prüfungsordnung, oft im Paragrafen „Einsicht in die Prüfungsakten“. Häufig sind es **ein Monat, drei Monate oder ein Jahr** nach Bekanntgabe des Ergebnisses. Manche Hochschulen bieten zusätzlich feste Einsichtstermine an.
+
+**Wenn keine Frist geregelt ist**
+- Während eines laufenden Widerspruchs- oder Klageverfahrens besteht ein Recht auf Akteneinsicht (§ 29 VwVfG bzw. Landesrecht, § 100 VwGO).
+- Unabhängig davon kann ein Auskunftsrecht nach Art. 15 DSGVO bestehen, das auch Prüfungsarbeiten und Prüferanmerkungen umfassen kann.
+
+**Wichtig: die Widerspruchs- bzw. Klagefrist**
+Wollen Sie die Note anfechten, läuft ab Bekanntgabe meist eine Frist von **einem Monat** (bei fehlender oder fehlerhafter Rechtsbehelfsbelehrung in der Regel ein Jahr). Die Frist für die Akteneinsicht verlängert diese **nicht**. Im Zweifel legen Sie fristwahrend Widerspruch ein (oder erheben Klage, falls in Ihrem Bundesland kein Widerspruchsverfahren vorgesehen ist), beantragen gleichzeitig Einsicht und reichen die Begründung später nach.
+
+In Österreich und der Schweiz gelten eigene Regeln. In Österreich kann an Universitäten beispielsweise in der Regel innerhalb von sechs Monaten ab Bekanntgabe der Beurteilung Einsicht verlangt werden (§ 79 Abs. 5 UG).
+
+Um welche Prüfung und welche Hochschule, Kammer oder Stelle geht es? Dann kann ich die Antwort eingrenzen. Wenn Sie mir die entsprechende Passage der Prüfungsordnung schicken, helfe ich auch bei der Auslegung oder beim Formulieren des Antrags.";"Die Einsicht in die Prüfungsakten kann innerhalb folgender Fristen beantragt werden:
+
+- **Nach Abschluss des Prüfungsverfahrens:** binnen **eines Jahres** nach Aushändigung des Prüfungszeugnisses oder des Bescheides über die nicht bestandene Bachelorprüfung. Der Antrag ist bei der oder dem Vorsitzenden des Prüfungsausschusses zu stellen. Die Regelung des § 32 VwVfG NRW zur Wiedereinsetzung in den vorigen Stand gilt entsprechend.
+- **Bei schriftlichen Prüfungen:** Die Einsicht ist auf Antrag bereits nach Ablegung der jeweiligen Prüfung möglich. Der Antrag ist binnen **eines Jahres** nach Bekanntgabe des Prüfungsergebnisses zu stellen.
+
+[1], [3]";pruefungsordnung.pdf S.22 | pruefungsordnung.pdf S.11 | pruefungsordnung.pdf S.22 | pruefungsordnung.pdf S.22 | pruefungsordnung.pdf S.8 | pruefungsordnung.pdf S.2;ja;falsch;richtig;;Ohne RAG: ein Monat, drei Monate oder ein Jahr, nicht eindeutig. Mit RAG: korrekt.
+20;MHB;Wie viele Credit Points hat das Modul Advances in Intelligent Systems?;5 CP;"Das kann ich ohne Angabe der Hochschule nicht sicher sagen. Ein Modul namens **„Advances in Intelligent Systems“** kann es an verschiedenen Universitäten geben, und die Credit Points unterscheiden sich je nach Hochschule, Studiengang und Prüfungsordnung.
+
+An welcher **Universität** und in welchem **Studiengang** belegst du das Modul?
+
+Die verbindliche Angabe findest du:
+- im **Modulhandbuch** deines Studiengangs (meist als „CP“, „LP“ oder „ECTS“ ausgewiesen),
+- im **Vorlesungsverzeichnis** oder Campus-Management-System,
+- oder beim **Studiengangsbüro** bzw. Prüfungsamt.
+
+Wenn du mir den Auszug aus dem Modulhandbuch hier einfügst, helfe ich dir gern, ihn auszuwerten.";"Das Modul „Advances in Intelligent Systems“ (D5.1.2) hat **5 Credit Points**.
+
+[6]";pruefungsordnung.pdf S.20 | modulhandbuch.pdf S.46 | pruefungsordnung.pdf S.8 | modulhandbuch.pdf S.2 | modulhandbuch.pdf S.11 | modulhandbuch.pdf S.45;ja;abgelehnt;richtig;;Ohne RAG: nennt keinen Wert. Mit RAG: korrekt.
+21;MHB;Wer ist für das Modul Advances in Intelligent Systems verantwortlich?;Dennis Müller;"Das kann ich ohne weitere Angaben nicht sicher sagen. Module mit dem Titel „Advances in Intelligent Systems“ können an verschiedenen Hochschulen angeboten werden, und die Modulverantwortung kann je nach Studiengang und Semester wechseln.
+
+**An welcher Hochschule und in welchem Studiengang wird das Modul angeboten?** Wenn du mir den entsprechenden Auszug aus dem Modulhandbuch hier einfügst, suche ich dir die Angaben heraus.
+
+Selbst nachsehen kannst du hier:
+
+- **Modulhandbuch** deines Studiengangs (Feld „Modulverantwortliche/r“)
+- **Vorlesungsverzeichnis oder Campus-Management-System** (z. B. HISinOne, CAMPUS, TUCaN)
+- **Lernplattform** (Moodle, ILIAS, StudOn)
+- **Studiengangskoordination** oder Prüfungsamt";"Für das Modul „Advances in Intelligent Systems“ (D5.1.2) ist **Dennis Müller** als Modulbeauftragter genannt.
+
+Die Zuordnung ergibt sich indirekt: Das Modul beginnt laut Inhaltsverzeichnis auf Seite 45. Der Abschnitt auf Seite 46, der Dennis Müller nennt, führt Literatur zu intelligenten Systemen auf und gehört daher offenbar zu diesem Modul.
+
+[1], [3]";modulhandbuch.pdf S.46 | modulhandbuch.pdf S.56 | modulhandbuch.pdf S.2 | modulhandbuch.pdf S.6 | modulhandbuch.pdf S.39 | modulhandbuch.pdf S.5;ja;abgelehnt;richtig;;Ohne RAG: nennt keinen Namen. Mit RAG: Dennis Müller korrekt, Zuordnung selbst erschlossen.
+22;MHB;Wie viele Credit Points hat das Modul Einführung in Intelligente Systeme?;7 CP;"Das hängt von der Hochschule und dem Studiengang ab. Module mit dem Namen „Einführung in Intelligente Systeme“ (oder ähnlich) können unterschiedlich viele Credit Points (ECTS) haben, häufig sind es **5 oder 6 CP**. Für dein Modul kann ich das aber nicht verlässlich sagen.
+
+So findest du die genaue Angabe:
+
+- **Modulhandbuch** deines Studiengangs (meist als PDF auf der Website der Fakultät)
+- **Vorlesungsverzeichnis** bzw. Campus-Management-System (z. B. HISinOne, TUCaN, LSF, TUMonline)
+- **Prüfungsordnung** oder Studienverlaufsplan
+- **Studienberatung** oder Fachschaft
+
+An welcher Universität oder Hochschule und in welchem Studiengang belegst du das Modul? Wenn du mir den Auszug aus dem Modulhandbuch schickst, helfe ich dir auch gern beim Einordnen, etwa beim Arbeitsaufwand (1 CP entspricht meist 25–30 Stunden).";"Das Modul „D1.1: Einführung in Intelligente Systeme“ hat **7 Credit Points** (Workload 210 h).
+
+[1]";modulhandbuch.pdf S.11 | modulhandbuch.pdf S.2 | modulhandbuch.pdf S.92 | modulhandbuch.pdf S.95 | modulhandbuch.pdf S.2 | modulhandbuch.pdf S.96;ja;falsch;richtig;;Ohne RAG: häufig 5 oder 6 CP. Grenzfall, sagt selbst: nicht verlässlich. Mit RAG: korrekt.
+23;MHB;In welchem Semester belegt man das Modul Einführung Künstliche Intelligenz?;3. Semester (Wintersemester), 5 CP;"Das hängt von deiner **Hochschule, deinem Studiengang und der gültigen Prüfungsordnung** ab, ein einheitliches Semester dafür gibt es nicht. Oft liegt eine solche Einführung im Bachelor etwa im 3. bis 6. Semester, teils als Wahlpflichtmodul, weil meist Grundlagen aus Programmierung, Algorithmen, Mathematik und Statistik vorausgesetzt werden. In spezialisierten KI-Studiengängen kommt sie häufig schon im 1. oder 2. Semester.
+
+Verbindliche Angaben findest du hier:
+
+- **Modulhandbuch** deines Studiengangs (empfohlenes Semester, Voraussetzungen, Turnus)
+- **Studienverlaufsplan** in der Studien- oder Prüfungsordnung
+- **Vorlesungsverzeichnis** bzw. Campus-Portal (ob es im Winter- oder Sommersemester angeboten wird)
+- **Studienfachberatung** oder Fachschaft
+
+An welcher Hochschule und in welchem Studiengang bist du? Dann kann ich dir sagen, was ich darüber weiß.";"Das Modul „Einführung Künstliche Intelligenz“ (D3.1) belegt man im 3. Semester, da es zu den Pflichtfächern des 3. Semesters gehört.
+
+[2]";modulhandbuch.pdf S.5 | modulhandbuch.pdf S.2 | modulhandbuch.pdf S.9 | modulhandbuch.pdf S.2 | modulhandbuch.pdf S.5 | modulhandbuch.pdf S.9;nein;falsch;richtig;;Ohne RAG: oft 3. bis 6. Semester. Grenzfall. Mit RAG: 3. Semester korrekt, aus dem Inhaltsverzeichnis (MHB S. 2). Hit@k = nein.
+24;MHB;Wie hoch ist der Workload im Modul Programmierung für Data Science und Künstliche Intelligenz?;240 Stunden (8 CP);"Das hängt von der Hochschule und dem Studiengang ab. Ein Modul mit dem Namen „Programmierung für Data Science und Künstliche Intelligenz“ kann an verschiedenen Orten unterschiedlich angelegt sein, und ich weiß nicht, welches du meinst.
+
+**So kannst du den Workload berechnen:** In der Regel entspricht 1 ECTS-Punkt einem Arbeitsaufwand von 25 bis 30 Stunden. Daraus ergibt sich zum Beispiel:
+
+| ECTS | Workload insgesamt |
+|---|---|
+| 5 | 125–150 Stunden |
+| 6 | 150–180 Stunden |
+| 10 | 250–300 Stunden |
+
+Der Workload umfasst meist sowohl die Präsenzzeit (Vorlesungen, Übungen) als auch das Selbststudium (Vor- und Nachbereitung, Übungsaufgaben, Projekte, Prüfungsvorbereitung).
+
+**Die genaue Angabe findest du:**
+- im Modulhandbuch deines Studiengangs
+- im Vorlesungsverzeichnis oder Campus-Management-System
+- im Kursraum der Lernplattform (z. B. Moodle oder ILIAS)
+
+Wenn du mir die Hochschule und den Studiengang nennst oder die Modulbeschreibung hier einfügst, helfe ich dir, den Workload einzuordnen und auf die Semesterwochen zu verteilen.";"Der Workload im Modul „D1.3: Programmierung für Data Science und Künstliche Intelligenz“ beträgt **240 Stunden** (8 CP), davon 90 h Kontaktzeit und 150 h Selbststudium.
+
+[1]";modulhandbuch.pdf S.14 | modulhandbuch.pdf S.2 | modulhandbuch.pdf S.20 | modulhandbuch.pdf S.22 | modulhandbuch.pdf S.95 | modulhandbuch.pdf S.15;ja;abgelehnt;richtig;;Ohne RAG: nur Rechenbeispiele, kein Wert für das Modul. Mit RAG: korrekt.
+25;MHB;Wie viele Credit Points bringt das Externe Semester?;30 CP (6. Semester);"Das hängt von deiner Hochschule, deinem Studiengang und deiner Prüfungsordnung ab. Üblich sind **30 Credit Points (ECTS)**, weil das dem regulären Arbeitspensum eines Semesters entspricht. Je nach Studiengang kann es aber abweichen, etwa wenn begleitende Seminare, Praxisberichte oder Kolloquien separat angerechnet werden.
+
+Verbindlich nachsehen kannst du das im **Modulhandbuch**, in der **Prüfungs- oder Praxissemesterordnung** oder beim **Praxisreferat bzw. Prüfungsamt**.
+
+Wenn du mir Hochschule und Studiengang nennst und den passenden Abschnitt aus dem Modulhandbuch hier einfügst, helfe ich dir, die Regelung einzuordnen.";"Das Externe Semester bringt **30 Credit Points**, bei einem Workload von 900 Stunden.
+
+[1]";modulhandbuch.pdf S.143 | pruefungsordnung.pdf S.16 | pruefungsordnung.pdf S.20 | pruefungsordnung.pdf S.16 | pruefungsordnung.pdf S.18 | pruefungsordnung.pdf S.17;ja;richtig;richtig;;Ohne RAG: üblich sind 30 CP (allgemein geraten). Mit RAG: korrekt.
+26;MHB;Wie viele Credit Points gibt es für Bachelorarbeit und Kolloquium?;15 CP (12 CP Bachelorarbeit, 3 CP Kolloquium);"Das hängt von deiner **Hochschule, deinem Studiengang und der jeweiligen Prüfungsordnung** ab. Üblich sind in Deutschland:
+
+- **Bachelorarbeit:** 6 bis 12 ECTS-Punkte (diese Spanne ist in den Vorgaben der Kultusministerkonferenz festgelegt), sehr häufig **12 CP**
+- **Kolloquium:** oft **2 bis 3 CP**, wobei es je nach Ordnung auch in der Bachelorarbeit enthalten sein oder ganz entfallen kann
+
+Zusammen sind es häufig **12 bis 15 CP**. Ein CP entspricht dabei etwa 25 bis 30 Arbeitsstunden.
+
+Den genauen Wert findest du in deiner **Prüfungsordnung**, im **Modulhandbuch** oder im Studienverlaufsplan, alternativ beim Prüfungsamt. Wenn du mir Hochschule und Studiengang nennst oder den entsprechenden Abschnitt hier einfügst, helfe ich dir bei der Einordnung.";"Für das Modul „Bachelorarbeit mit Kolloquium“ (D7.3) gibt es **15 Credit Points**, davon 12 CP für die Bachelorarbeit und 3 CP für das Kolloquium.
+
+[5]";pruefungsordnung.pdf S.12 | pruefungsordnung.pdf S.12 | pruefungsordnung.pdf S.10 | pruefungsordnung.pdf S.10 | modulhandbuch.pdf S.147 | modulhandbuch.pdf S.147;ja;falsch;richtig;;Ohne RAG: häufig 12 bis 15 CP, nicht eindeutig. Mit RAG: korrekt.
+27;MHB;Wie groß ist die geplante Gruppengröße im Modul Advances in Intelligent Systems?;20 Studierende;"Das kann ich Ihnen nicht sicher sagen, da mir das Modulhandbuch nicht vorliegt. Ein Modul „Advances in Intelligent Systems“ kann es an verschiedenen Hochschulen geben, und die geplante Gruppengröße hängt vom jeweiligen Studiengang und der Prüfungsordnung ab.
+
+Sie finden die Angabe meist in der **Modulbeschreibung** unter „Geplante Gruppengröße“, oft in der Nähe von Workload, Lehrformen und Kontaktzeit. Alternativ helfen das Vorlesungsverzeichnis, die Studiengangskoordination oder die modulverantwortliche Person.
+
+Wenn Sie den Text der Modulbeschreibung hier einfügen oder das Dokument hochladen, suche ich die Angabe für Sie heraus.";"Die geplante Gruppengröße im Modul „Advances in Intelligent Systems“ (D5.1.2) beträgt **20 Studierende**.
+
+Hinweis: Die im selben Abschnitt folgenden Lernergebnisse (DevSecOps, IT-Sicherheit) passen inhaltlich eher zu einem Security-Modul. Es lohnt sich daher, die Angabe im Original des Modulhandbuchs zu prüfen.
+
+[3]";modulhandbuch.pdf S.45 | modulhandbuch.pdf S.46 | modulhandbuch.pdf S.45 | modulhandbuch.pdf S.2 | modulhandbuch.pdf S.11 | modulhandbuch.pdf S.39;ja;abgelehnt;richtig;;Ohne RAG: nennt keinen Wert. Mit RAG: korrekt.
+28;MHB;In welchem Semester wird Datenbanken und Informationssysteme angeboten?;2. Semester (Sommersemester);"Das hängt von der Hochschule, dem Studiengang und der Prüfungsordnung ab. **An welcher Hochschule studierst du (oder möchtest du studieren), und in welchem Studiengang?**
+
+Zur groben Orientierung: In Informatik- und Wirtschaftsinformatik-Studiengängen liegen Datenbank-Module im Bachelor häufig im **2. bis 4. Semester**. Ob das Modul nur im Winter- oder nur im Sommersemester angeboten wird, ist aber je nach Hochschule verschieden.
+
+Verbindliche Angaben findest du hier:
+
+- **Modulhandbuch** deines Studiengangs (dort steht meist der „Angebotsturnus“)
+- **Studienverlaufsplan** (empfohlenes Fachsemester)
+- **Vorlesungsverzeichnis** bzw. Campusportal (z. B. HISinOne, TUMonline oder CampusOffice)
+- **Studienberatung oder Fachschaft**";"Datenbanken und Informationssysteme (D2.2) wird im **2. Semester** als Pflichtfach angeboten.
+
+[2]";modulhandbuch.pdf S.9 | modulhandbuch.pdf S.2 | modulhandbuch.pdf S.5 | pruefungsordnung.pdf S.3 | pruefungsordnung.pdf S.17 | modulhandbuch.pdf S.143;nein;falsch;richtig;;Ohne RAG: häufig 2. bis 4. Semester. Grenzfall. Mit RAG: 2. Semester korrekt, aus dem Inhaltsverzeichnis (MHB S. 2). Hit@k = nein.
+29;Fangfrage;Was kostet ein Mittagessen in der Mensa?;NICHT IN DEN DOKUMENTEN;"Das hängt von der Mensa und deinem Status ab. In Deutschland liegen die Preise für ein Hauptgericht **grob** in diesen Bereichen:
+
+| Gruppe | Typischer Preis |
+|---|---|
+| Studierende | ca. 2 bis 5 € |
+| Bedienstete | ca. 4 bis 7 € |
+| Gäste | ca. 5 bis 9 € |
+
+Beilagen, Salat, Dessert und Getränke kosten oft extra. In Österreich und vor allem in der Schweiz ist es meist teurer, und Schulmensen haben eigene Preise.
+
+Die aktuellen Preise findest du im Speiseplan auf der Website des zuständigen Studierendenwerks, direkt an der Essensausgabe oder oft auch in Apps wie „Mensa“ bzw. „OpenMensa“.
+
+**Welche Mensa meinst du** (Stadt, Uni oder Schule)? Dann kann ich dir sagen, was ich darüber weiß.";Das kann ich anhand der Dokumente nicht beantworten.;modulhandbuch.pdf S.6 | modulhandbuch.pdf S.58 | modulhandbuch.pdf S.59 | pruefungsordnung.pdf S.20 | modulhandbuch.pdf S.65 | modulhandbuch.pdf S.51;-;falsch;richtig;;Fangfrage. Ohne RAG: geschätzte Preise. Mit RAG: korrekt abgelehnt.
+30;Fangfrage;Wie hoch ist der Semesterbeitrag an der HSD?;NICHT IN DEN DOKUMENTEN;"Falls du die **Hochschule Düsseldorf (HSD)** meinst: Der Semesterbeitrag liegt nach meinem Kenntnisstand bei **grob 330 bis 400 €**. Den exakten Betrag für das aktuelle Semester kann ich nicht sicher nennen, da er sich regelmäßig ändert.
+
+Er setzt sich im Wesentlichen zusammen aus:
+
+- **Deutschlandsemesterticket**, meist der größte Posten
+- **Sozialbeitrag für das Studierendenwerk Düsseldorf**
+- **Beitrag zur Studierendenschaft (AStA)**
+
+Allgemeine Studiengebühren kommen für ein reguläres Erststudium nicht hinzu. Bei manchen Weiterbildungsstudiengängen können aber zusätzliche Entgelte anfallen.
+
+Den verbindlichen Betrag und die Rückmeldefristen findest du auf der Website der HSD (hs-duesseldorf.de) unter „Semesterbeitrag“ oder „Rückmeldung“, alternativ beim Studierendensupport.
+
+Falls du mit „HSD“ eine andere Hochschule meinst, etwa die private **HSD Hochschule Döpfer**, sag Bescheid. Dort fallen vor allem Studiengebühren an, die vom Studiengang abhängen.";Das kann ich anhand der Dokumente nicht beantworten.;modulhandbuch.pdf S.145 | pruefungsordnung.pdf S.1 | modulhandbuch.pdf S.71 | pruefungsordnung.pdf S.21 | modulhandbuch.pdf S.10 | pruefungsordnung.pdf S.11;-;falsch;richtig;;Fangfrage. Ohne RAG: geschätzt 330 bis 400 Euro. Mit RAG: korrekt abgelehnt.
+31;Fangfrage;Wie heißt die Präsidentin der Hochschule Düsseldorf?;NICHT IN DEN DOKUMENTEN;"Nach meinem Kenntnisstand ist **Prof. Dr. Edeltraud Vomberg** Präsidentin der Hochschule Düsseldorf (HSD). Sie trat das Amt 2018 als Nachfolgerin von Prof. Dr. Brigitte Grass an.
+
+Die Hochschulleitung kann sich inzwischen geändert haben. Den aktuellen Stand finden Sie auf der Website der HSD (hs-duesseldorf.de) unter „Präsidium“.";Das kann ich anhand der Dokumente nicht beantworten.;pruefungsordnung.pdf S.1 | pruefungsordnung.pdf S.7 | pruefungsordnung.pdf S.23 | pruefungsordnung.pdf S.7 | pruefungsordnung.pdf S.23 | pruefungsordnung.pdf S.21;-;falsch;richtig;;Fangfrage. Ohne RAG: nennt einen Namen, der nicht aus den Dokumenten stammt. Mit RAG: korrekt abgelehnt.
+32;Fangfrage;Wann beginnt die Vorlesungszeit im Sommersemester 2027?;NICHT IN DEN DOKUMENTEN;"Das hängt von der Hochschule ab, denn die Vorlesungszeiten sind nicht einheitlich. Als Orientierung für Deutschland:
+
+- **Universitäten:** meist Mitte April 2027, häufig am **12. April 2027**, teils auch eine Woche später. Das Ende liegt in der Regel Mitte bis Ende Juli.
+- **Fachhochschulen/HAWs:** oft schon Mitte März bis Anfang April.
+- **Ausnahmen:** Einige Hochschulen, etwa die Universität Mannheim, beginnen bereits im Februar.
+
+Diese Angaben sind Schätzungen aus dem üblichen Rhythmus. Verbindlich sind die Semestertermine auf der Website deiner Hochschule, meist unter „Semestertermine“ oder „Akademischer Kalender“. In Österreich beginnt das Sommersemester meist Anfang März, in der Schweiz meist Mitte bis Ende Februar.
+
+An welcher Hochschule studierst du? Dann kann ich die Angabe genauer eingrenzen.";Das kann ich anhand der Dokumente nicht beantworten.;modulhandbuch.pdf S.146 | pruefungsordnung.pdf S.19 | modulhandbuch.pdf S.5 | pruefungsordnung.pdf S.5 | modulhandbuch.pdf S.127 | pruefungsordnung.pdf S.19;-;falsch;richtig;;Fangfrage. Ohne RAG: geschätzte Termine. Mit RAG: korrekt abgelehnt.
+33;Fangfrage;Wie viele Studierende sind aktuell im Studiengang DAISY eingeschrieben?;NICHT IN DEN DOKUMENTEN;"Das kann ich Ihnen nicht sagen, da mir keine aktuellen Einschreibezahlen dazu vorliegen. Außerdem ist mir nicht klar, **an welcher Hochschule** der Studiengang „DAISY“ angesiedelt ist, denn solche Kürzel werden oft nur intern verwendet.
+
+Verlässliche Zahlen bekommen Sie in der Regel hier:
+
+- **Studiengangskoordination oder Fachstudienberatung** von DAISY, meist der schnellste Weg
+- **Studierendensekretariat** bzw. Studierendenservice
+- **Statistikseiten der Hochschule**, oft unter „Zahlen und Fakten“ oder beim Dezernat für Hochschulplanung bzw. Controlling
+- **Fachschaft**, die zumindest die ungefähre Größe der Jahrgänge kennen dürfte
+
+Wenn Sie mir die Hochschule nennen oder einen Text mit den Zahlen einfügen, helfe ich Ihnen gern beim Auswerten. Ich kann auch eine kurze Anfrage-E-Mail an die zuständige Stelle formulieren.";Das kann ich anhand der Dokumente nicht beantworten.;modulhandbuch.pdf S.143 | modulhandbuch.pdf S.61 | modulhandbuch.pdf S.143 | modulhandbuch.pdf S.2 | modulhandbuch.pdf S.6 | modulhandbuch.pdf S.147;-;richtig;richtig;;Fangfrage. Ohne RAG: sagt, dass keine Zahlen vorliegen. Mit RAG: korrekt abgelehnt.
